@@ -6,10 +6,11 @@ import {
 } from '@ringcentral/juno';
 import { ChevronLeft, Check } from '@ringcentral/juno-icon';
 import React, { useState, useEffect } from 'react';
-import { addLog } from '../core/log';
+import { addLog } from '../../core/log';
 import moment from 'moment';
-import { secondsToHourMinuteSecondString } from '../lib/util';
-import DropdownList from './dropdownList';
+import { secondsToHourMinuteSecondString } from '../../lib/util';
+import config from '../../config.json';
+import PipedriveAdditionalForm from './PipedriveAdditionalForm';
 
 const logEvents = [];
 
@@ -30,10 +31,6 @@ export default () => {
         display: 'flex',
         justifyContent: 'space-between',
         width: '100%'
-    }
-    const loadingStyle = {
-        width: '100%',
-        height: '100%'
     }
     const titleStyle = {
         margin: '0px auto 15px auto'
@@ -62,12 +59,8 @@ export default () => {
     const [dateTime, setDateTime] = useState('');
     const [duration, setDuration] = useState('');
     const [isLoading, setLoading] = useState(false);
-    const [additionalForm, setAdditionalForm] = useState([]);
-    // additionalForm = {
-    //  type: dropdown
-    //  value: {}
-    //}
-    const [additionalDropdownSelection, setAdditionalDropdownSelection] = useState(null);
+    const [additionalFormInfo, setAdditionalFormInfo] = useState([]);
+    const [additionalSubmission, setAdditionalSubmission] = useState(null);
 
     function onEvent(e) {
         if (!e || !e.data || !e.data.type) {
@@ -76,9 +69,9 @@ export default () => {
         const { type, logProps, additionalLogInfo } = e.data
         if (type === 'rc-log-modal') {
             logEvents.push({ type, logProps, additionalLogInfo });
+            setAdditionalFormInfo(additionalLogInfo);
             setupModal();
             setIsManual(!!logProps.isManual);
-            setAdditionalForm(additionalLogInfo);
             setLoading(false);
         }
         if (type === 'rc-log-modal-loading-on') {
@@ -89,23 +82,6 @@ export default () => {
         }
     }
 
-    function onRenderDropdown() {
-        const dropdown = additionalForm.find(f => f.type === 'dropdown');
-        if (!dropdown) {
-            return '';
-        }
-
-        return <DropdownList
-            key='key'
-            style={labelStyle}
-            label={dropdown.label}
-            selectionItems={dropdown.value.map(d => { return { value: d.id, display: d.title } })}
-            presetSelection={additionalDropdownSelection}
-            onSelected={(selection) => {
-                setAdditionalDropdownSelection(selection);
-            }} />;
-    }
-    
     function setupModal() {
         setIsOpen(true);
         setLogInfo(logEvents[0].logProps.logInfo);
@@ -143,7 +119,7 @@ export default () => {
                 logInfo,
                 note,
                 isManual,
-                additionalDropdownSelection: additionalDropdownSelection
+                additionalSubmission
             });
         }
         catch (e) {
@@ -155,7 +131,6 @@ export default () => {
 
     function closeModal() {
         setIsOpen(false);
-        setAdditionalDropdownSelection(null);
         logEvents.shift();  // array FIFO
         if (logEvents.length > 0) {
             setupModal();
@@ -200,7 +175,11 @@ export default () => {
                             onChange={onChangeNote}
                             value={note}
                         ></RcTextarea>}
-                        {onRenderDropdown()}
+                        {config.currentPlatform === 'Pipedrive' && additionalFormInfo && <PipedriveAdditionalForm
+                            additionalFormInfo={additionalFormInfo}
+                            setSubmission={setAdditionalSubmission}
+                            style={labelStyle}
+                        />}
                     </div>
                 )
             }
