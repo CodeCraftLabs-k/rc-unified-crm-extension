@@ -483846,6 +483846,7 @@ var Adapter_Adapter = (Adapter_dec = Object(di["Module"])({
               case 18:
                 this._alert.alert({
                   level: data.alertLevel,
+                  ttl: data.ttl,
                   message: 'showCustomAlertMessage',
                   payload: {
                     alertMessage: data.alertMessage
