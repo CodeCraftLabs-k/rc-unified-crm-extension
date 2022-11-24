@@ -349,7 +349,7 @@ for (var collections = getKeys(DOMIterables), i = 0; i < collections.length; i++
 
 "use strict";
 
-var addToUnscopables = __webpack_require__(290);
+var addToUnscopables = __webpack_require__(291);
 var step = __webpack_require__(530);
 var Iterators = __webpack_require__(242);
 var toIObject = __webpack_require__(129);
@@ -1457,7 +1457,7 @@ var palette = __webpack_require__(112);
 var paletteContrastText = __webpack_require__(679);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var styles_radius = __webpack_require__(263);
+var styles_radius = __webpack_require__(264);
 
 // CONCATENATED MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/rippleEnter.js
 var rippleEnter_makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
@@ -1545,7 +1545,7 @@ var wks = __webpack_require__(85);
 var wksExt = __webpack_require__(377);
 var wksDefine = __webpack_require__(524);
 var enumKeys = __webpack_require__(814);
-var isArray = __webpack_require__(286);
+var isArray = __webpack_require__(287);
 var anObject = __webpack_require__(80);
 var isObject = __webpack_require__(82);
 var toObject = __webpack_require__(135);
@@ -1555,7 +1555,7 @@ var createDesc = __webpack_require__(164);
 var _create = __webpack_require__(240);
 var gOPNExt = __webpack_require__(525);
 var $GOPD = __webpack_require__(188);
-var $GOPS = __webpack_require__(285);
+var $GOPS = __webpack_require__(286);
 var $DP = __webpack_require__(100);
 var $keys = __webpack_require__(187);
 var gOPD = $GOPD.f;
@@ -1681,7 +1681,7 @@ if (!USE_NATIVE) {
   $GOPD.f = $getOwnPropertyDescriptor;
   $DP.f = $defineProperty;
   __webpack_require__(227).f = gOPNExt.f = $getOwnPropertyNames;
-  __webpack_require__(268).f = $propertyIsEnumerable;
+  __webpack_require__(269).f = $propertyIsEnumerable;
   $GOPS.f = $getOwnPropertySymbols;
 
   if (DESCRIPTORS && !__webpack_require__(174)) {
@@ -1893,7 +1893,7 @@ __webpack_require__(449)(String, 'String', function (iterated) {
 "use strict";
 
 var $export = __webpack_require__(43);
-var $indexOf = __webpack_require__(267)(false);
+var $indexOf = __webpack_require__(268)(false);
 var $native = [].indexOf;
 var NEGATIVE_ZERO = !!$native && 1 / [1].indexOf(1, -0) < 0;
 
@@ -2622,7 +2622,7 @@ module.exports["default"] = module.exports, module.exports.__esModule = true;
 "use strict";
 /* harmony import */ var _babel_runtime_helpers_esm_extends__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(4);
 /* harmony import */ var _material_ui_styles__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(5277);
-/* harmony import */ var _defaultTheme__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(258);
+/* harmony import */ var _defaultTheme__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(259);
 
 
 
@@ -9075,7 +9075,7 @@ module.exports["default"] = module.exports, module.exports.__esModule = true;
 // 22.1.2.2 / 15.4.3.2 Array.isArray(arg)
 var $export = __webpack_require__(43);
 
-$export($export.S, 'Array', { isArray: __webpack_require__(286) });
+$export($export.S, 'Array', { isArray: __webpack_require__(287) });
 
 
 /***/ }),
@@ -9104,7 +9104,7 @@ if (new Date(NaN) + '' != INVALID_DATE) {
 
 __webpack_require__(1112);
 var anObject = __webpack_require__(80);
-var $flags = __webpack_require__(291);
+var $flags = __webpack_require__(292);
 var DESCRIPTORS = __webpack_require__(94);
 var TO_STRING = 'toString';
 var $toString = /./[TO_STRING];
@@ -10587,7 +10587,7 @@ $export($export.P + $export.F * forced, 'Array', {
     return $find(this, callbackfn, arguments.length > 1 ? arguments[1] : undefined);
   }
 });
-__webpack_require__(290)(KEY);
+__webpack_require__(291)(KEY);
 
 
 /***/ }),
@@ -11170,7 +11170,7 @@ var SelectionState = __webpack_require__(408);
 var convertFromDraftStateToRaw = __webpack_require__(5010);
 var convertFromHTMLToContentBlocks = __webpack_require__(1571);
 var convertFromRawToDraftState = __webpack_require__(5013);
-var generateRandomKey = __webpack_require__(278);
+var generateRandomKey = __webpack_require__(279);
 var getDefaultKeyBinding = __webpack_require__(1574);
 var getVisibleSelectionRect = __webpack_require__(5018);
 
@@ -11408,7 +11408,7 @@ function exactProp(propTypes) {
 var formatMuiErrorMessage = __webpack_require__(669);
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/typeof.js
-var esm_typeof = __webpack_require__(280);
+var esm_typeof = __webpack_require__(281);
 
 // EXTERNAL MODULE: ./node_modules/@material-ui/utils/node_modules/react-is/index.js
 var react_is = __webpack_require__(1051);
@@ -31263,7 +31263,7 @@ var toObject = __webpack_require__(135);
 var toLength = __webpack_require__(107);
 var toInteger = __webpack_require__(152);
 var advanceStringIndex = __webpack_require__(455);
-var regExpExec = __webpack_require__(292);
+var regExpExec = __webpack_require__(293);
 var max = Math.max;
 var min = Math.min;
 var floor = Math.floor;
@@ -31275,7 +31275,7 @@ var maybeToString = function (it) {
 };
 
 // @@replace logic
-__webpack_require__(293)('replace', 2, function (defined, REPLACE, $replace, maybeCallNative) {
+__webpack_require__(294)('replace', 2, function (defined, REPLACE, $replace, maybeCallNative) {
   return [
     // `String.prototype.replace` method
     // https://tc39.github.io/ecma262/#sec-string.prototype.replace
@@ -32180,7 +32180,7 @@ var anObject = __webpack_require__(80);
 var speciesConstructor = __webpack_require__(333);
 var advanceStringIndex = __webpack_require__(455);
 var toLength = __webpack_require__(107);
-var callRegExpExec = __webpack_require__(292);
+var callRegExpExec = __webpack_require__(293);
 var regexpExec = __webpack_require__(243);
 var fails = __webpack_require__(78);
 var $min = Math.min;
@@ -32194,7 +32194,7 @@ var MAX_UINT32 = 0xffffffff;
 var SUPPORTS_Y = !fails(function () { RegExp(MAX_UINT32, 'y'); });
 
 // @@split logic
-__webpack_require__(293)('split', 2, function (defined, SPLIT, $split, maybeCallNative) {
+__webpack_require__(294)('split', 2, function (defined, SPLIT, $split, maybeCallNative) {
   var internalSplit;
   if (
     'abbc'[$SPLIT](/(b)*/)[1] == 'c' ||
@@ -34957,7 +34957,7 @@ function selector(prototype, property, _ref) {
 /* harmony import */ var _material_ui_styles__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(515);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(0);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _defaultTheme__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(258);
+/* harmony import */ var _defaultTheme__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(259);
 
 
 
@@ -36513,7 +36513,7 @@ $export($export.P + $export.F * forced, 'Array', {
     return $find(this, callbackfn, arguments.length > 1 ? arguments[1] : undefined);
   }
 });
-__webpack_require__(290)(KEY);
+__webpack_require__(291)(KEY);
 
 
 /***/ }),
@@ -37039,7 +37039,7 @@ function deprecatedPropType(validator, reason) {
   };
 }
 // EXTERNAL MODULE: ./node_modules/@material-ui/core/esm/utils/isMuiElement.js
-var isMuiElement = __webpack_require__(259);
+var isMuiElement = __webpack_require__(260);
 
 // EXTERNAL MODULE: ./node_modules/@material-ui/core/esm/utils/ownerDocument.js
 var ownerDocument = __webpack_require__(109);
@@ -37217,7 +37217,7 @@ function createProvider(storeKey) {
 }
 /* harmony default export */ var components_Provider = (createProvider());
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/assertThisInitialized.js
-var assertThisInitialized = __webpack_require__(261);
+var assertThisInitialized = __webpack_require__(262);
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/extends.js
 var esm_extends = __webpack_require__(4);
@@ -38131,7 +38131,7 @@ exports["default"] = _default;
 /* harmony import */ var tiny_warning__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(500);
 /* harmony import */ var _babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(322);
 /* harmony import */ var _babel_runtime_helpers_esm_inheritsLoose__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(111);
-/* harmony import */ var _babel_runtime_helpers_esm_assertThisInitialized__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(261);
+/* harmony import */ var _babel_runtime_helpers_esm_assertThisInitialized__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(262);
 /* harmony import */ var _babel_runtime_helpers_esm_objectWithoutPropertiesLoose__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(97);
 
 
@@ -45182,7 +45182,7 @@ var esm_extends = __webpack_require__(4);
 var makeStyles = __webpack_require__(1885);
 
 // EXTERNAL MODULE: ./node_modules/@material-ui/core/esm/styles/defaultTheme.js
-var defaultTheme = __webpack_require__(258);
+var defaultTheme = __webpack_require__(259);
 
 // CONCATENATED MODULE: ./node_modules/@material-ui/core/esm/styles/makeStyles.js
 
@@ -45586,7 +45586,7 @@ module.exports = function (TYPE, $create) {
 
 // 26.1.6 Reflect.get(target, propertyKey [, receiver])
 var gOPD = __webpack_require__(188);
-var getPrototypeOf = __webpack_require__(269);
+var getPrototypeOf = __webpack_require__(270);
 var has = __webpack_require__(128);
 var $export = __webpack_require__(43);
 var isObject = __webpack_require__(82);
@@ -46077,7 +46077,7 @@ module.exports = exports = namespace()
 Object.defineProperty(exports, "__esModule", { value: true });
 var Constants_1 = __webpack_require__(160);
 var Enums_1 = __webpack_require__(116);
-var Grammar_1 = __webpack_require__(276);
+var Grammar_1 = __webpack_require__(277);
 var Utils;
 (function (Utils) {
     function defer() {
@@ -46299,7 +46299,7 @@ var Utils;
 
 var CharacterMetadata = __webpack_require__(194);
 var ContentStateInlineStyle = __webpack_require__(4935);
-var DraftFeatureFlags = __webpack_require__(304);
+var DraftFeatureFlags = __webpack_require__(305);
 var Immutable = __webpack_require__(68);
 
 var applyEntityToContentState = __webpack_require__(4936);
@@ -46623,7 +46623,7 @@ module.exports = Object.keys || function keys(O) {
 /* 188 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var pIE = __webpack_require__(268);
+var pIE = __webpack_require__(269);
 var createDesc = __webpack_require__(164);
 var toIObject = __webpack_require__(129);
 var toPrimitive = __webpack_require__(173);
@@ -46751,7 +46751,7 @@ var _ramda = __webpack_require__(67);
 
 var _moment = _interopRequireDefault(__webpack_require__(32));
 
-var _phoneNumber = __webpack_require__(294);
+var _phoneNumber = __webpack_require__(295);
 
 var _ObjectMap = __webpack_require__(27);
 
@@ -48425,7 +48425,7 @@ $export($export.P + $export.F * __webpack_require__(823)(INCLUDES), 'String', {
 
 // https://github.com/tc39/Array.prototype.includes
 var $export = __webpack_require__(43);
-var $includes = __webpack_require__(267)(true);
+var $includes = __webpack_require__(268)(true);
 
 $export($export.P, 'Array', {
   includes: function includes(el /* , fromIndex = 0 */) {
@@ -48433,7 +48433,7 @@ $export($export.P, 'Array', {
   }
 });
 
-__webpack_require__(290)('includes');
+__webpack_require__(291)('includes');
 
 
 /***/ }),
@@ -49103,11 +49103,11 @@ exports.getFindPhoneNumber = exports.isExtensionExist = exports.isAnExtension = 
 
 __webpack_require__(454);
 
-__webpack_require__(289);
+__webpack_require__(290);
 
 __webpack_require__(35);
 
-__webpack_require__(287);
+__webpack_require__(288);
 
 __webpack_require__(40);
 
@@ -49678,7 +49678,7 @@ var _connectionStatus = _interopRequireDefault(__webpack_require__(1480));
 
 var _sessionStatus = _interopRequireDefault(__webpack_require__(170));
 
-var _webphoneHelper = __webpack_require__(309);
+var _webphoneHelper = __webpack_require__(254);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -50374,10 +50374,10 @@ if (!$Number(' 0o1') || !$Number('0b1') || $Number('+0x1')) {
 var anObject = __webpack_require__(80);
 var toLength = __webpack_require__(107);
 var advanceStringIndex = __webpack_require__(455);
-var regExpExec = __webpack_require__(292);
+var regExpExec = __webpack_require__(293);
 
 // @@match logic
-__webpack_require__(293)('match', 1, function (defined, MATCH, $match, maybeCallNative) {
+__webpack_require__(294)('match', 1, function (defined, MATCH, $match, maybeCallNative) {
   return [
     // `String.prototype.match` method
     // https://tc39.github.io/ecma262/#sec-string.prototype.match
@@ -50995,7 +50995,7 @@ var PROTOTYPE = 'prototype';
 // Create object with fake `null` prototype: use iframe Object with cleared prototype
 var createDict = function () {
   // Thrash, waste and sodomy: IE GC bug
-  var iframe = __webpack_require__(284)('iframe');
+  var iframe = __webpack_require__(285)('iframe');
   var i = enumBugKeys.length;
   var lt = '<';
   var gt = '>';
@@ -51070,7 +51070,7 @@ module.exports = {};
 "use strict";
 
 
-var regexpFlags = __webpack_require__(291);
+var regexpFlags = __webpack_require__(292);
 
 var nativeExec = RegExp.prototype.exec;
 // This always refers to the native implementation, because the
@@ -51137,10 +51137,10 @@ module.exports = patchedExec;
 
 var anObject = __webpack_require__(80);
 var sameValue = __webpack_require__(526);
-var regExpExec = __webpack_require__(292);
+var regExpExec = __webpack_require__(293);
 
 // @@search logic
-__webpack_require__(293)('search', 1, function (defined, SEARCH, $search, maybeCallNative) {
+__webpack_require__(294)('search', 1, function (defined, SEARCH, $search, maybeCallNative) {
   return [
     // `String.prototype.search` method
     // https://tc39.github.io/ecma262/#sec-string.prototype.search
@@ -52847,6 +52847,276 @@ module.exports = warning;
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
+/* WEBPACK VAR INJECTION */(function(global) {
+
+__webpack_require__(1);
+
+__webpack_require__(13);
+
+__webpack_require__(41);
+
+__webpack_require__(18);
+
+__webpack_require__(37);
+
+__webpack_require__(36);
+
+__webpack_require__(22);
+
+__webpack_require__(9);
+
+__webpack_require__(8);
+
+__webpack_require__(35);
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.isChrome = isChrome;
+exports.isFirefox = isFirefox;
+exports.isEnableMidLinesInSDP = isEnableMidLinesInSDP;
+exports.isWebSocketSupport = isWebSocketSupport;
+exports.isWebRTCSupport = isWebRTCSupport;
+exports.isBrowserSupport = isBrowserSupport;
+exports.extractHeadersData = extractHeadersData;
+exports.getCallQueueName = getCallQueueName;
+exports.normalizeSession = normalizeSession;
+exports.isRing = isRing;
+exports.isOnHold = isOnHold;
+exports.sortByCreationTimeDesc = sortByCreationTimeDesc;
+exports.sortByLastActiveTimeDesc = sortByLastActiveTimeDesc;
+exports.isConferenceSession = isConferenceSession;
+exports.isRecording = isRecording;
+
+__webpack_require__(821);
+
+__webpack_require__(5);
+
+__webpack_require__(6);
+
+__webpack_require__(3);
+
+__webpack_require__(11);
+
+__webpack_require__(91);
+
+__webpack_require__(40);
+
+__webpack_require__(44);
+
+__webpack_require__(14);
+
+__webpack_require__(229);
+
+var _recordStatus = _interopRequireDefault(__webpack_require__(156));
+
+var _sessionStatus = _interopRequireDefault(__webpack_require__(170));
+
+var _utils = __webpack_require__(851);
+
+var _callDirections = _interopRequireDefault(__webpack_require__(98));
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
+
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
+
+function _iterableToArrayLimit(arr, i) { var _i = arr && (typeof Symbol !== "undefined" && arr[Symbol.iterator] || arr["@@iterator"]); if (_i == null) return; var _arr = []; var _n = true; var _d = false; var _s, _e; try { for (_i = _i.call(arr); !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"] != null) _i["return"](); } finally { if (_d) throw _e; } } return _arr; }
+
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+
+var environment;
+
+if (typeof window !== 'undefined') {
+  environment = window;
+}
+
+if (typeof global !== 'undefined') {
+  environment = global.window || global;
+}
+
+function isChrome() {
+  if (!environment.navigator) {
+    return false;
+  }
+
+  var browserUa = environment.navigator.userAgent.toLowerCase();
+  return !!browserUa.match(/chrom(e|ium)/);
+}
+
+function isFirefox() {
+  if (!environment.navigator) {
+    return false;
+  }
+
+  var browserUa = environment.navigator.userAgent.toLowerCase();
+  return browserUa.indexOf('firefox') > -1 && !isChrome();
+}
+
+function isEnableMidLinesInSDP() {
+  if (!isFirefox()) {
+    return false;
+  }
+
+  var version = parseInt(navigator.userAgent.toLowerCase().match(/firefox\/([0-9]+)/)[1], 10);
+  return version >= 63;
+}
+
+function isWebSocketSupport() {
+  return !!(environment && environment.WebSocket);
+}
+
+function isWebRTCSupport() {
+  if (!environment.navigator) {
+    return false;
+  }
+
+  return !!(environment.MediaStream && environment.RTCPeerConnection && environment.navigator.mediaDevices.getUserMedia);
+}
+
+function isBrowserSupport() {
+  return isWebSocketSupport() && isWebRTCSupport();
+}
+
+function extractHeadersData(session, headers) {
+  if (headers && headers['P-Rc-Api-Ids'] && headers['P-Rc-Api-Ids'][0] && headers['P-Rc-Api-Ids'][0].raw) {
+    /**
+     * interface PartyData {
+     *  "partyId": String,
+     *  "sessionId": String
+     * }
+     *
+     * INFO: partyId is ID of the participant in current Session. Mostly it represents User on the call,
+     * it could be active participant (talking right now) or already disconnected User,
+     * e.g. who made a transfer to another person.
+     * To identify the User who owns the party you need to find owner.extensionId within party.
+     */
+    var data = headers['P-Rc-Api-Ids'][0].raw.split(';').map(function (sub) {
+      return sub.split('=');
+    }).reduce(function (accum, _ref) {
+      var _ref2 = _slicedToArray(_ref, 2),
+          key = _ref2[0],
+          value = _ref2[1];
+
+      accum[(0, _utils.camelize)(key)] = value;
+      return accum;
+    }, {});
+
+    if (Object.keys(data).length) {
+      session.__rc_partyData = data;
+    }
+  }
+
+  if (headers && headers['Call-ID'] && headers['Call-ID'][0] && headers['Call-ID'][0].raw) {
+    session.__rc_callId = headers['Call-ID'][0].raw;
+  }
+}
+
+function getCallQueueName(_ref3) {
+  var direction = _ref3.direction,
+      toUserName = _ref3.toUserName,
+      fromUserName = _ref3.fromUserName;
+
+  if (direction === _callDirections["default"].outbound) {
+    return null;
+  }
+
+  var queueName = null;
+
+  if (toUserName && fromUserName === toUserName && toUserName.endsWith(' - ')) {
+    queueName = toUserName;
+  }
+
+  return queueName;
+}
+
+function normalizeSession(session) {
+  return {
+    id: session.id,
+    callId: session.__rc_callId,
+    direction: session.__rc_direction,
+    callStatus: session.__rc_callStatus,
+    to: session.request.to.uri.user,
+    toUserName: session.request.to.displayName,
+    from: session.request.from.uri.user,
+    fromNumber: session.__rc_fromNumber,
+    fromUserName: session.request.from.displayName,
+    fromTag: session.fromTag,
+    toTag: session.toTag,
+    startTime: session.startTime && new Date(session.startTime).getTime(),
+    creationTime: session.__rc_creationTime,
+    isOnHold: !!session.localHold,
+    isOnMute: !!session.__rc_isOnMute,
+    isOnFlip: !!session.__rc_isOnFlip,
+    isOnTransfer: !!session.__rc_isOnTransfer,
+    isToVoicemail: !!session.__rc_isToVoicemail,
+    isForwarded: !!session.__rc_isForwarded,
+    isReplied: !!session.__rc_isReplied,
+    recordStatus: session.__rc_recordStatus || _recordStatus["default"].idle,
+    contactMatch: session.__rc_contactMatch,
+    minimized: !!session.__rc_minimized,
+    partyData: session.__rc_partyData || null,
+    lastActiveTime: session.__rc_lastActiveTime,
+    cached: false,
+    removed: false,
+    callQueueName: getCallQueueName({
+      direction: session.__rc_direction,
+      toUserName: session.request.to.displayName,
+      fromUserName: session.request.from.displayName
+    }),
+    warmTransferSessionId: session.__rc_transferSessionId
+  };
+}
+
+function isRing(session) {
+  return !!(session && session.direction === _callDirections["default"].inbound && session.callStatus === _sessionStatus["default"].connecting);
+}
+
+function isOnHold(session) {
+  return !!(session && session.isOnHold);
+}
+
+function sortByCreationTimeDesc(l, r) {
+  return r.startTime - l.startTime;
+}
+
+function sortByLastActiveTimeDesc(l, r) {
+  if (!l || !r) {
+    return 0;
+  }
+
+  if (r.lastActiveTime !== l.lastActiveTime) {
+    return r.lastActiveTime - l.lastActiveTime;
+  }
+
+  return sortByCreationTimeDesc(l, r);
+}
+/**
+ * HACK: this function is not very reliable, only use it before the merging complete.
+ */
+
+
+function isConferenceSession(session) {
+  return session && session.to && session.to.indexOf('conf_') === 0;
+}
+
+function isRecording(session) {
+  return !!(session && (session.recordStatus === _recordStatus["default"].pending || session.recordStatus === _recordStatus["default"].recording));
+}
+//# sourceMappingURL=webphoneHelper.js.map
+
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(84)))
+
+/***/ }),
+/* 255 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
 
 
 __webpack_require__(1);
@@ -52908,7 +53178,7 @@ Modal.defaultProps = {
 
 
 /***/ }),
-/* 255 */
+/* 256 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -52961,7 +53231,7 @@ IconLine.defaultProps = {
 
 
 /***/ }),
-/* 256 */
+/* 257 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -52987,7 +53257,7 @@ ArrowDown['iconName'] = 'arrow-down';
 
 
 /***/ }),
-/* 257 */
+/* 258 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53013,7 +53283,7 @@ DeleteCircle['iconName'] = 'delete_circle';
 
 
 /***/ }),
-/* 258 */
+/* 259 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53023,7 +53293,7 @@ var defaultTheme = Object(_createMuiTheme__WEBPACK_IMPORTED_MODULE_0__[/* defaul
 /* harmony default export */ __webpack_exports__["a"] = (defaultTheme);
 
 /***/ }),
-/* 259 */
+/* 260 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53036,7 +53306,7 @@ function isMuiElement(element, muiNames) {
 }
 
 /***/ }),
-/* 260 */
+/* 261 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -53222,7 +53492,7 @@ exports.default = SDK;
 //# sourceMappingURL=SDK.js.map
 
 /***/ }),
-/* 261 */
+/* 262 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53236,7 +53506,7 @@ function _assertThisInitialized(self) {
 }
 
 /***/ }),
-/* 262 */
+/* 263 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var toString = __webpack_require__(912);
@@ -53270,7 +53540,7 @@ module.exports = uniqueId;
 
 
 /***/ }),
-/* 263 */
+/* 264 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53288,7 +53558,7 @@ function radius(name) {
 
 
 /***/ }),
-/* 264 */
+/* 265 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53297,7 +53567,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony default export */ __webpack_exports__["default"] = ({"messages":"RecentActivityMessages_messages","messageItem":"RecentActivityMessages_messageItem","localMessageItem":"RecentActivityMessages_localMessageItem","dl":"RecentActivityMessages_dl","messageSubject":"RecentActivityMessages_messageSubject","messageTime":"RecentActivityMessages_messageTime","unread":"RecentActivityMessages_unread","noRecords":"RecentActivityMessages_noRecords","spinner":"RecentActivityMessages_spinner"});
 
 /***/ }),
-/* 265 */
+/* 266 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53325,8 +53595,8 @@ var RcIconButtonFocusVisibleInsetSize = {
 
 
 /***/ }),
-/* 266 */,
-/* 267 */
+/* 267 */,
+/* 268 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // false -> Array#indexOf
@@ -53355,14 +53625,14 @@ module.exports = function (IS_INCLUDES) {
 
 
 /***/ }),
-/* 268 */
+/* 269 */
 /***/ (function(module, exports) {
 
 exports.f = {}.propertyIsEnumerable;
 
 
 /***/ }),
-/* 269 */
+/* 270 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 19.1.2.9 / 15.2.3.2 Object.getPrototypeOf(O)
@@ -53381,7 +53651,7 @@ module.exports = Object.getPrototypeOf || function (O) {
 
 
 /***/ }),
-/* 270 */
+/* 271 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 19.1.2.5 Object.freeze(O)
@@ -53396,7 +53666,7 @@ __webpack_require__(204)('freeze', function ($freeze) {
 
 
 /***/ }),
-/* 271 */
+/* 272 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -53424,13 +53694,13 @@ if (__webpack_require__(94)) {
   var toObject = __webpack_require__(135);
   var isArrayIter = __webpack_require__(825);
   var create = __webpack_require__(240);
-  var getPrototypeOf = __webpack_require__(269);
+  var getPrototypeOf = __webpack_require__(270);
   var gOPN = __webpack_require__(227).f;
   var getIterFn = __webpack_require__(826);
   var uid = __webpack_require__(159);
   var wks = __webpack_require__(85);
   var createArrayMethod = __webpack_require__(166);
-  var createArrayIncludes = __webpack_require__(267);
+  var createArrayIncludes = __webpack_require__(268);
   var speciesConstructor = __webpack_require__(333);
   var ArrayIterators = __webpack_require__(6);
   var Iterators = __webpack_require__(242);
@@ -53883,7 +54153,7 @@ if (__webpack_require__(94)) {
 
 
 /***/ }),
-/* 272 */
+/* 273 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -53915,7 +54185,7 @@ exports["default"] = _default;
 
 
 /***/ }),
-/* 273 */
+/* 274 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -53938,12 +54208,12 @@ exports["default"] = _default;
 
 
 /***/ }),
-/* 274 */
+/* 275 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var store = __webpack_require__(883)('wks');
 var uid = __webpack_require__(555);
-var Symbol = __webpack_require__(298).Symbol;
+var Symbol = __webpack_require__(299).Symbol;
 var USE_SYMBOL = typeof Symbol == 'function';
 
 var $exports = module.exports = function (name) {
@@ -53955,7 +54225,7 @@ $exports.store = store;
 
 
 /***/ }),
-/* 275 */
+/* 276 */
 /***/ (function(module, exports) {
 
 /**
@@ -53992,7 +54262,7 @@ module.exports = isObject;
 
 
 /***/ }),
-/* 276 */
+/* 277 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54038,7 +54308,7 @@ var Grammar;
 
 
 /***/ }),
-/* 277 */
+/* 278 */
 /***/ (function(module, exports) {
 
 module.exports = extend
@@ -54063,7 +54333,7 @@ function extend() {
 
 
 /***/ }),
-/* 278 */
+/* 279 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54097,7 +54367,7 @@ function generateRandomKey() {
 module.exports = generateRandomKey;
 
 /***/ }),
-/* 279 */
+/* 280 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54200,7 +54470,7 @@ Object.keys(_DataFetcherV2Consumer2).forEach(function (key) {
 
 
 /***/ }),
-/* 280 */
+/* 281 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -54222,7 +54492,7 @@ function _typeof(obj) {
 }
 
 /***/ }),
-/* 281 */
+/* 282 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -54232,7 +54502,7 @@ var breakpointList = ['xs', 'sm', 'md', 'lg', 'xl'];
 
 
 /***/ }),
-/* 282 */
+/* 283 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(global) {/**
@@ -54306,7 +54576,7 @@ module.exports.Client = RavenConstructor;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(84)))
 
 /***/ }),
-/* 283 */
+/* 284 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54335,7 +54605,7 @@ exports["default"] = _default;
 
 
 /***/ }),
-/* 284 */
+/* 285 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var isObject = __webpack_require__(82);
@@ -54348,14 +54618,14 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 285 */
+/* 286 */
 /***/ (function(module, exports) {
 
 exports.f = Object.getOwnPropertySymbols;
 
 
 /***/ }),
-/* 286 */
+/* 287 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 7.2.2 IsArray(argument)
@@ -54366,7 +54636,7 @@ module.exports = Array.isArray || function isArray(arg) {
 
 
 /***/ }),
-/* 287 */
+/* 288 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54380,7 +54650,7 @@ __webpack_require__(527)('trim', function ($trim) {
 
 
 /***/ }),
-/* 288 */
+/* 289 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 20.3.4.36 / 15.9.5.43 Date.prototype.toISOString()
@@ -54394,7 +54664,7 @@ $export($export.P + $export.F * (Date.prototype.toISOString !== toISOString), 'D
 
 
 /***/ }),
-/* 289 */
+/* 290 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54411,7 +54681,7 @@ $export($export.P + $export.F * !__webpack_require__(145)([].some, true), 'Array
 
 
 /***/ }),
-/* 290 */
+/* 291 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 22.1.3.31 Array.prototype[@@unscopables]
@@ -54424,7 +54694,7 @@ module.exports = function (key) {
 
 
 /***/ }),
-/* 291 */
+/* 292 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54444,7 +54714,7 @@ module.exports = function () {
 
 
 /***/ }),
-/* 292 */
+/* 293 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54472,7 +54742,7 @@ module.exports = function (R, S) {
 
 
 /***/ }),
-/* 293 */
+/* 294 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54575,7 +54845,7 @@ module.exports = function (KEY, length, exec) {
 
 
 /***/ }),
-/* 294 */
+/* 295 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54672,7 +54942,7 @@ function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj;
 
 
 /***/ }),
-/* 295 */
+/* 296 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54746,7 +55016,7 @@ function background(target, name, _ref) {
 
 
 /***/ }),
-/* 296 */
+/* 297 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -54848,7 +55118,7 @@ var createPath = exports.createPath = function createPath(location) {
 };
 
 /***/ }),
-/* 297 */
+/* 298 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -54880,7 +55150,7 @@ __webpack_require__.r(__webpack_exports__);
 });
 
 /***/ }),
-/* 298 */
+/* 299 */
 /***/ (function(module, exports) {
 
 // https://github.com/zloirock/core-js/issues/86#issuecomment-115759028
@@ -54892,7 +55162,7 @@ if (typeof __g == 'number') __g = global; // eslint-disable-line no-undef
 
 
 /***/ }),
-/* 299 */
+/* 300 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // Thank's IE8 for his funny defineProperty
@@ -54902,7 +55172,7 @@ module.exports = !__webpack_require__(395)(function () {
 
 
 /***/ }),
-/* 300 */
+/* 301 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var Symbol = __webpack_require__(346),
@@ -54936,7 +55206,7 @@ module.exports = baseGetTag;
 
 
 /***/ }),
-/* 301 */
+/* 302 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -55056,7 +55326,7 @@ var Exceptions;
 
 
 /***/ }),
-/* 302 */
+/* 303 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -55071,7 +55341,7 @@ exports.default = _default;
 module.exports = exports["default"];
 
 /***/ }),
-/* 303 */
+/* 304 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -55237,7 +55507,7 @@ exports["default"] = _default;
 
 
 /***/ }),
-/* 304 */
+/* 305 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -55261,7 +55531,7 @@ var DraftFeatureFlags = __webpack_require__(4934);
 module.exports = DraftFeatureFlags;
 
 /***/ }),
-/* 305 */
+/* 306 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -55287,7 +55557,7 @@ exports["default"] = _default;
 
 
 /***/ }),
-/* 306 */
+/* 307 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -55354,7 +55624,7 @@ exports.default = _default;
 module.exports = exports["default"];
 
 /***/ }),
-/* 307 */
+/* 308 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -55363,7 +55633,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony default export */ __webpack_exports__["default"] = ({"scroll":"MeetingConfigs_scroll","section":"MeetingConfigs_section","title":"MeetingConfigs_title","label":"MeetingConfigs_label","labelLight":"MeetingConfigs_labelLight","fixTopMargin":"MeetingConfigs_fixTopMargin","password":"MeetingConfigs_password","passwordBox":"MeetingConfigs_passwordBox","spaceBetween":"MeetingConfigs_spaceBetween","recurringGroup":"MeetingConfigs_recurringGroup","inline":"MeetingConfigs_inline","input":"MeetingConfigs_input","labelDark":"MeetingConfigs_labelDark","hiddenTopBorder":"MeetingConfigs_hiddenTopBorder","dropDown":"MeetingConfigs_dropDown","arrow":"MeetingConfigs_arrow","icon":"MeetingConfigs_icon","datePicker":"MeetingConfigs_datePicker","timeText":"MeetingConfigs_timeText","dateText":"MeetingConfigs_dateText","timePicker":"MeetingConfigs_timePicker","useTimePicker":"MeetingConfigs_useTimePicker","timeInput":"MeetingConfigs_timeInput","colon":"MeetingConfigs_colon","dateIcon":"MeetingConfigs_dateIcon","timeIcon":"MeetingConfigs_timeIcon","dateTimeBox":"MeetingConfigs_dateTimeBox","duration":"MeetingConfigs_duration","list":"MeetingConfigs_list","hoursList":"MeetingConfigs_hoursList","minutesList":"MeetingConfigs_minutesList","recurringDescribe":"MeetingConfigs_recurringDescribe","meetingOptions":"MeetingConfigs_meetingOptions","videoDescribe":"MeetingConfigs_videoDescribe","RecurringMeetingDiv":"MeetingConfigs_RecurringMeetingDiv","videoDiv":"MeetingConfigs_videoDiv","meetingOptionsDiv":"MeetingConfigs_meetingOptionsDiv","dropdownSelect":"MeetingConfigs_dropdownSelect","notShrink":"MeetingConfigs_notShrink","defaultShrink":"MeetingConfigs_defaultShrink","pmiHintContainer":"MeetingConfigs_pmiHintContainer"});
 
 /***/ }),
-/* 308 */
+/* 309 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -56013,276 +56283,6 @@ function version_version(uuid) {
 
 
 /***/ }),
-/* 309 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-/* WEBPACK VAR INJECTION */(function(global) {
-
-__webpack_require__(1);
-
-__webpack_require__(13);
-
-__webpack_require__(41);
-
-__webpack_require__(18);
-
-__webpack_require__(37);
-
-__webpack_require__(36);
-
-__webpack_require__(22);
-
-__webpack_require__(9);
-
-__webpack_require__(8);
-
-__webpack_require__(35);
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.isChrome = isChrome;
-exports.isFirefox = isFirefox;
-exports.isEnableMidLinesInSDP = isEnableMidLinesInSDP;
-exports.isWebSocketSupport = isWebSocketSupport;
-exports.isWebRTCSupport = isWebRTCSupport;
-exports.isBrowserSupport = isBrowserSupport;
-exports.extractHeadersData = extractHeadersData;
-exports.getCallQueueName = getCallQueueName;
-exports.normalizeSession = normalizeSession;
-exports.isRing = isRing;
-exports.isOnHold = isOnHold;
-exports.sortByCreationTimeDesc = sortByCreationTimeDesc;
-exports.sortByLastActiveTimeDesc = sortByLastActiveTimeDesc;
-exports.isConferenceSession = isConferenceSession;
-exports.isRecording = isRecording;
-
-__webpack_require__(821);
-
-__webpack_require__(5);
-
-__webpack_require__(6);
-
-__webpack_require__(3);
-
-__webpack_require__(11);
-
-__webpack_require__(91);
-
-__webpack_require__(40);
-
-__webpack_require__(44);
-
-__webpack_require__(14);
-
-__webpack_require__(229);
-
-var _recordStatus = _interopRequireDefault(__webpack_require__(156));
-
-var _sessionStatus = _interopRequireDefault(__webpack_require__(170));
-
-var _utils = __webpack_require__(851);
-
-var _callDirections = _interopRequireDefault(__webpack_require__(98));
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
-
-function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
-
-function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-
-function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
-
-function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
-
-function _iterableToArrayLimit(arr, i) { var _i = arr && (typeof Symbol !== "undefined" && arr[Symbol.iterator] || arr["@@iterator"]); if (_i == null) return; var _arr = []; var _n = true; var _d = false; var _s, _e; try { for (_i = _i.call(arr); !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"] != null) _i["return"](); } finally { if (_d) throw _e; } } return _arr; }
-
-function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
-
-var environment;
-
-if (typeof window !== 'undefined') {
-  environment = window;
-}
-
-if (typeof global !== 'undefined') {
-  environment = global.window || global;
-}
-
-function isChrome() {
-  if (!environment.navigator) {
-    return false;
-  }
-
-  var browserUa = environment.navigator.userAgent.toLowerCase();
-  return !!browserUa.match(/chrom(e|ium)/);
-}
-
-function isFirefox() {
-  if (!environment.navigator) {
-    return false;
-  }
-
-  var browserUa = environment.navigator.userAgent.toLowerCase();
-  return browserUa.indexOf('firefox') > -1 && !isChrome();
-}
-
-function isEnableMidLinesInSDP() {
-  if (!isFirefox()) {
-    return false;
-  }
-
-  var version = parseInt(navigator.userAgent.toLowerCase().match(/firefox\/([0-9]+)/)[1], 10);
-  return version >= 63;
-}
-
-function isWebSocketSupport() {
-  return !!(environment && environment.WebSocket);
-}
-
-function isWebRTCSupport() {
-  if (!environment.navigator) {
-    return false;
-  }
-
-  return !!(environment.MediaStream && environment.RTCPeerConnection && environment.navigator.mediaDevices.getUserMedia);
-}
-
-function isBrowserSupport() {
-  return isWebSocketSupport() && isWebRTCSupport();
-}
-
-function extractHeadersData(session, headers) {
-  if (headers && headers['P-Rc-Api-Ids'] && headers['P-Rc-Api-Ids'][0] && headers['P-Rc-Api-Ids'][0].raw) {
-    /**
-     * interface PartyData {
-     *  "partyId": String,
-     *  "sessionId": String
-     * }
-     *
-     * INFO: partyId is ID of the participant in current Session. Mostly it represents User on the call,
-     * it could be active participant (talking right now) or already disconnected User,
-     * e.g. who made a transfer to another person.
-     * To identify the User who owns the party you need to find owner.extensionId within party.
-     */
-    var data = headers['P-Rc-Api-Ids'][0].raw.split(';').map(function (sub) {
-      return sub.split('=');
-    }).reduce(function (accum, _ref) {
-      var _ref2 = _slicedToArray(_ref, 2),
-          key = _ref2[0],
-          value = _ref2[1];
-
-      accum[(0, _utils.camelize)(key)] = value;
-      return accum;
-    }, {});
-
-    if (Object.keys(data).length) {
-      session.__rc_partyData = data;
-    }
-  }
-
-  if (headers && headers['Call-ID'] && headers['Call-ID'][0] && headers['Call-ID'][0].raw) {
-    session.__rc_callId = headers['Call-ID'][0].raw;
-  }
-}
-
-function getCallQueueName(_ref3) {
-  var direction = _ref3.direction,
-      toUserName = _ref3.toUserName,
-      fromUserName = _ref3.fromUserName;
-
-  if (direction === _callDirections["default"].outbound) {
-    return null;
-  }
-
-  var queueName = null;
-
-  if (toUserName && fromUserName === toUserName && toUserName.endsWith(' - ')) {
-    queueName = toUserName;
-  }
-
-  return queueName;
-}
-
-function normalizeSession(session) {
-  return {
-    id: session.id,
-    callId: session.__rc_callId,
-    direction: session.__rc_direction,
-    callStatus: session.__rc_callStatus,
-    to: session.request.to.uri.user,
-    toUserName: session.request.to.displayName,
-    from: session.request.from.uri.user,
-    fromNumber: session.__rc_fromNumber,
-    fromUserName: session.request.from.displayName,
-    fromTag: session.fromTag,
-    toTag: session.toTag,
-    startTime: session.startTime && new Date(session.startTime).getTime(),
-    creationTime: session.__rc_creationTime,
-    isOnHold: !!session.localHold,
-    isOnMute: !!session.__rc_isOnMute,
-    isOnFlip: !!session.__rc_isOnFlip,
-    isOnTransfer: !!session.__rc_isOnTransfer,
-    isToVoicemail: !!session.__rc_isToVoicemail,
-    isForwarded: !!session.__rc_isForwarded,
-    isReplied: !!session.__rc_isReplied,
-    recordStatus: session.__rc_recordStatus || _recordStatus["default"].idle,
-    contactMatch: session.__rc_contactMatch,
-    minimized: !!session.__rc_minimized,
-    partyData: session.__rc_partyData || null,
-    lastActiveTime: session.__rc_lastActiveTime,
-    cached: false,
-    removed: false,
-    callQueueName: getCallQueueName({
-      direction: session.__rc_direction,
-      toUserName: session.request.to.displayName,
-      fromUserName: session.request.from.displayName
-    }),
-    warmTransferSessionId: session.__rc_transferSessionId
-  };
-}
-
-function isRing(session) {
-  return !!(session && session.direction === _callDirections["default"].inbound && session.callStatus === _sessionStatus["default"].connecting);
-}
-
-function isOnHold(session) {
-  return !!(session && session.isOnHold);
-}
-
-function sortByCreationTimeDesc(l, r) {
-  return r.startTime - l.startTime;
-}
-
-function sortByLastActiveTimeDesc(l, r) {
-  if (!l || !r) {
-    return 0;
-  }
-
-  if (r.lastActiveTime !== l.lastActiveTime) {
-    return r.lastActiveTime - l.lastActiveTime;
-  }
-
-  return sortByCreationTimeDesc(l, r);
-}
-/**
- * HACK: this function is not very reliable, only use it before the merging complete.
- */
-
-
-function isConferenceSession(session) {
-  return session && session.to && session.to.indexOf('conf_') === 0;
-}
-
-function isRecording(session) {
-  return !!(session && (session.recordStatus === _recordStatus["default"].pending || session.recordStatus === _recordStatus["default"].recording));
-}
-//# sourceMappingURL=webphoneHelper.js.map
-
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(84)))
-
-/***/ }),
 /* 310 */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -56298,7 +56298,7 @@ exports["default"] = exports.normalizeNumber = normalizeNumber;
 
 __webpack_require__(77);
 
-var _phoneNumber = __webpack_require__(294);
+var _phoneNumber = __webpack_require__(295);
 
 /**
  * @function
@@ -57001,7 +57001,7 @@ function _createClass(Constructor, protoProps, staticProps) {
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "c", function() { return focusVisibleShadowStyle; });
 /* harmony import */ var _styled_components__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(51);
 /* harmony import */ var _newPalette__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(79);
-/* harmony import */ var _radius__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(263);
+/* harmony import */ var _radius__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(264);
 var __makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
     if (Object.defineProperty) { Object.defineProperty(cooked, "raw", { value: raw }); } else { cooked.raw = raw; }
     return cooked;
@@ -57132,7 +57132,7 @@ var rcIconButtonWarning = [
 var StyledIconButton = __webpack_require__(5488);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/utils/IconButtonUtils.js
-var IconButtonUtils = __webpack_require__(265);
+var IconButtonUtils = __webpack_require__(266);
 
 // CONCATENATED MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/IconButton.js
 var __makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
@@ -57347,7 +57347,7 @@ exports["default"] = _default;
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = !__webpack_require__(94) && !__webpack_require__(78)(function () {
-  return Object.defineProperty(__webpack_require__(284)('div'), 'a', { get: function () { return 7; } }).a != 7;
+  return Object.defineProperty(__webpack_require__(285)('div'), 'a', { get: function () { return 7; } }).a != 7;
 });
 
 
@@ -58251,7 +58251,7 @@ var _phoneSources = __webpack_require__(701);
 
 var _formatMessage = _interopRequireDefault(__webpack_require__(176));
 
-var _DropdownSelect = _interopRequireDefault(__webpack_require__(273));
+var _DropdownSelect = _interopRequireDefault(__webpack_require__(274));
 
 var _i18n = _interopRequireDefault(__webpack_require__(4042));
 
@@ -58602,7 +58602,7 @@ exports["default"] = _default;
 /* 342 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var global = __webpack_require__(298);
+var global = __webpack_require__(299);
 var core = __webpack_require__(168);
 var ctx = __webpack_require__(1356);
 var hide = __webpack_require__(392);
@@ -58675,7 +58675,7 @@ var IE8_DOM_DEFINE = __webpack_require__(1357);
 var toPrimitive = __webpack_require__(878);
 var dP = Object.defineProperty;
 
-exports.f = __webpack_require__(299) ? Object.defineProperty : function defineProperty(O, P, Attributes) {
+exports.f = __webpack_require__(300) ? Object.defineProperty : function defineProperty(O, P, Attributes) {
   anObject(O);
   P = toPrimitive(P, true);
   anObject(Attributes);
@@ -58803,7 +58803,7 @@ var __extends = (this && this.__extends) || (function () {
 Object.defineProperty(exports, "__esModule", { value: true });
 var Constants_1 = __webpack_require__(160);
 var Enums_1 = __webpack_require__(116);
-var Grammar_1 = __webpack_require__(276);
+var Grammar_1 = __webpack_require__(277);
 var Utils_1 = __webpack_require__(178);
 var getSupportedHeader = function (request) {
     var optionTags = [];
@@ -60013,7 +60013,7 @@ function formatDuration(duration) {
 /* 359 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isObject = __webpack_require__(275),
+var isObject = __webpack_require__(276),
     now = __webpack_require__(4203),
     toNumber = __webpack_require__(4204);
 
@@ -60272,7 +60272,7 @@ var RcMenuListContext = Object(react__WEBPACK_IMPORTED_MODULE_0__["createContext
 /* 363 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGetTag = __webpack_require__(300),
+var baseGetTag = __webpack_require__(301),
     isArray = __webpack_require__(183),
     isObjectLike = __webpack_require__(250);
 
@@ -60513,7 +60513,7 @@ var toConsumableArray = __webpack_require__(133);
 var objectWithoutPropertiesLoose = __webpack_require__(97);
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/assertThisInitialized.js
-var assertThisInitialized = __webpack_require__(261);
+var assertThisInitialized = __webpack_require__(262);
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/inheritsLoose.js
 var inheritsLoose = __webpack_require__(111);
@@ -62878,7 +62878,7 @@ var _warning = __webpack_require__(253);
 
 var _warning2 = _interopRequireDefault(_warning);
 
-var _PathUtils = __webpack_require__(296);
+var _PathUtils = __webpack_require__(297);
 
 var _Actions = __webpack_require__(494);
 
@@ -62960,7 +62960,7 @@ var locationsAreEqual = exports.locationsAreEqual = function locationsAreEqual(a
 
 var dP = __webpack_require__(343);
 var createDesc = __webpack_require__(553);
-module.exports = __webpack_require__(299) ? function (object, key, value) {
+module.exports = __webpack_require__(300) ? function (object, key, value) {
   return dP.f(object, key, createDesc(1, value));
 } : function (object, key, value) {
   object[key] = value;
@@ -64217,7 +64217,7 @@ var Buttons_Button_Button = __webpack_require__(1691);
 var Icon = __webpack_require__(514);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/ArrowDown.js
-var ArrowDown = __webpack_require__(256);
+var ArrowDown = __webpack_require__(257);
 
 // CONCATENATED MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/SplitButton/styles/StyledArrowIcon.js
 var StyledArrowIcon_makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
@@ -64262,7 +64262,7 @@ var focusVisible = __webpack_require__(323);
 var nonTouchHoverMedia = __webpack_require__(237);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/Button/styles/StyledButton.js
 var StyledButton = __webpack_require__(5492);
@@ -64271,7 +64271,7 @@ var StyledButton = __webpack_require__(5492);
 var StyledIconButton = __webpack_require__(5488);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/utils/IconButtonUtils.js
-var IconButtonUtils = __webpack_require__(265);
+var IconButtonUtils = __webpack_require__(266);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/utils/classes.js
 var utils_classes = __webpack_require__(123);
@@ -65309,7 +65309,7 @@ exports["default"] = _default;
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return handleBreakpoints; });
 /* harmony import */ var _babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(133);
 /* harmony import */ var _babel_runtime_helpers_esm_extends__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(4);
-/* harmony import */ var _babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(280);
+/* harmony import */ var _babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(281);
 /* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2);
 /* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _merge__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(317);
@@ -65558,7 +65558,7 @@ ArrowUp['iconName'] = 'arrow-up';
 /***/ (function(module, exports, __webpack_require__) {
 
 var debounce = __webpack_require__(359),
-    isObject = __webpack_require__(275);
+    isObject = __webpack_require__(276);
 
 /** Error message constants. */
 var FUNC_ERROR_TEXT = 'Expected a function';
@@ -68238,7 +68238,7 @@ module.exports = __webpack_require__(203)('native-function-to-string', Function.
 
 var has = __webpack_require__(128);
 var toIObject = __webpack_require__(129);
-var arrayIndexOf = __webpack_require__(267)(false);
+var arrayIndexOf = __webpack_require__(268)(false);
 var IE_PROTO = __webpack_require__(331)('IE_PROTO');
 
 module.exports = function (object, names) {
@@ -68318,7 +68318,7 @@ var hide = __webpack_require__(114);
 var Iterators = __webpack_require__(242);
 var $iterCreate = __webpack_require__(528);
 var setToStringTag = __webpack_require__(239);
-var getPrototypeOf = __webpack_require__(269);
+var getPrototypeOf = __webpack_require__(270);
 var ITERATOR = __webpack_require__(85)('iterator');
 var BUGGY = !([].keys && 'next' in [].keys()); // Safari has buggy iterators w/o `next`
 var FF_ITERATOR = '@@iterator';
@@ -68427,7 +68427,7 @@ module.exports = function (original, length) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var isObject = __webpack_require__(82);
-var isArray = __webpack_require__(286);
+var isArray = __webpack_require__(287);
 var SPECIES = __webpack_require__(85)('species');
 
 module.exports = function (original) {
@@ -68453,7 +68453,7 @@ var inheritIfRequired = __webpack_require__(817);
 var dP = __webpack_require__(100).f;
 var gOPN = __webpack_require__(227).f;
 var isRegExp = __webpack_require__(450);
-var $flags = __webpack_require__(291);
+var $flags = __webpack_require__(292);
 var $RegExp = global.RegExp;
 var Base = $RegExp;
 var proto = $RegExp.prototype;
@@ -69930,7 +69930,7 @@ var DataView = __webpack_require__(4160),
     Promise = __webpack_require__(4161),
     Set = __webpack_require__(4162),
     WeakMap = __webpack_require__(4163),
-    baseGetTag = __webpack_require__(300),
+    baseGetTag = __webpack_require__(301),
     toSource = __webpack_require__(1373);
 
 /** `Object#toString` result references. */
@@ -71638,7 +71638,7 @@ Archive['iconName'] = 'archive';
 var ArrowDown2 = __webpack_require__(420);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/ArrowDown.js
-var ArrowDown = __webpack_require__(256);
+var ArrowDown = __webpack_require__(257);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/ArrowLeft2.js
 var ArrowLeft2 = __webpack_require__(424);
@@ -72757,7 +72757,7 @@ DefaultVideo['iconName'] = 'default-video';
 /* harmony default export */ var icon_DefaultVideo = (DefaultVideo);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/DeleteCircle.js
-var DeleteCircle = __webpack_require__(257);
+var DeleteCircle = __webpack_require__(258);
 
 // CONCATENATED MODULE: ./node_modules/@ringcentral/juno/es6/icon/Delete.js
 var Delete_assign = (undefined && undefined.__assign) || function () {
@@ -84631,7 +84631,7 @@ Object.keys(_MessageSender2).forEach(function (key) {
 /* 499 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGetTag = __webpack_require__(300),
+var baseGetTag = __webpack_require__(301),
     getPrototype = __webpack_require__(894),
     isObjectLike = __webpack_require__(250);
 
@@ -85166,7 +85166,7 @@ function useThemeProps(_a) {
 /* unused harmony export isPlainObject */
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return deepmerge; });
 /* harmony import */ var _babel_runtime_helpers_esm_extends__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(4);
-/* harmony import */ var _babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(280);
+/* harmony import */ var _babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(281);
 
 
 function isPlainObject(item) {
@@ -85351,7 +85351,7 @@ function useResultRef(cb) {
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(0);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(51);
-/* harmony import */ var _icon_DeleteCircle__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(257);
+/* harmony import */ var _icon_DeleteCircle__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(258);
 /* harmony import */ var _Buttons_IconButton__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(324);
 var __makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
     if (Object.defineProperty) { Object.defineProperty(cooked, "raw", { value: raw }); } else { cooked.raw = raw; }
@@ -85438,7 +85438,7 @@ var _interopRequireDefault = __webpack_require__(92);
 exports.__esModule = true;
 exports.default = scrollbarSize;
 
-var _inDOM = _interopRequireDefault(__webpack_require__(302));
+var _inDOM = _interopRequireDefault(__webpack_require__(303));
 
 var size;
 
@@ -86097,7 +86097,7 @@ module.exports = {
 
 // all object keys, includes non-enumerable and symbols
 var gOPN = __webpack_require__(227);
-var gOPS = __webpack_require__(285);
+var gOPS = __webpack_require__(286);
 var anObject = __webpack_require__(80);
 var Reflect = __webpack_require__(72).Reflect;
 module.exports = Reflect && Reflect.ownKeys || function ownKeys(it) {
@@ -88641,7 +88641,7 @@ module.exports = keys;
 /* 562 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGetTag = __webpack_require__(300),
+var baseGetTag = __webpack_require__(301),
     isObjectLike = __webpack_require__(250);
 
 /** `Object#toString` result references. */
@@ -91983,7 +91983,7 @@ var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
 var _classnames = _interopRequireDefault(__webpack_require__(25));
 
-var _dates = _interopRequireDefault(__webpack_require__(306));
+var _dates = _interopRequireDefault(__webpack_require__(307));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -96887,8 +96887,8 @@ function parseColor(color, defaultColor, useMain) {
 /* 627 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGetTag = __webpack_require__(300),
-    isObject = __webpack_require__(275);
+var baseGetTag = __webpack_require__(301),
+    isObject = __webpack_require__(276);
 
 /** `Object#toString` result references. */
 var asyncTag = '[object AsyncFunction]',
@@ -97007,7 +97007,7 @@ function useIconService() {
 "use strict";
 /* harmony import */ var _babel_runtime_helpers_esm_extends__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(4);
 /* harmony import */ var _material_ui_styles__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(5284);
-/* harmony import */ var _defaultTheme__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(258);
+/* harmony import */ var _defaultTheme__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(259);
 
 
 
@@ -98152,7 +98152,7 @@ var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
 var _classnames = _interopRequireDefault(__webpack_require__(25));
 
-var _Modal = _interopRequireDefault(__webpack_require__(254));
+var _Modal = _interopRequireDefault(__webpack_require__(255));
 
 var _styles = _interopRequireDefault(__webpack_require__(5064));
 
@@ -99321,7 +99321,7 @@ var _runTransitionHook2 = _interopRequireDefault(_runTransitionHook);
 
 var _LocationUtils = __webpack_require__(391);
 
-var _PathUtils = __webpack_require__(296);
+var _PathUtils = __webpack_require__(297);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -99444,7 +99444,7 @@ var _runTransitionHook = __webpack_require__(867);
 
 var _runTransitionHook2 = _interopRequireDefault(_runTransitionHook);
 
-var _PathUtils = __webpack_require__(296);
+var _PathUtils = __webpack_require__(297);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -99985,7 +99985,7 @@ function getScrollbarSize() {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return useId; });
-/* harmony import */ var lodash_uniqueId__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(262);
+/* harmony import */ var lodash_uniqueId__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(263);
 /* harmony import */ var lodash_uniqueId__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash_uniqueId__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _useResultRef__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(510);
 
@@ -100150,7 +100150,7 @@ var RcCheckboxClasses = Object(_foundation__WEBPACK_IMPORTED_MODULE_0__[/* RcCla
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(0);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(51);
-/* harmony import */ var _icon_ArrowDown__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(256);
+/* harmony import */ var _icon_ArrowDown__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(257);
 /* harmony import */ var _Icon__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(514);
 var __makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
     if (Object.defineProperty) { Object.defineProperty(cooked, "raw", { value: raw }); } else { cooked.raw = raw; }
@@ -102287,8 +102287,8 @@ exports["default"] = _default;
 
 // all enumerable object keys, includes symbols
 var getKeys = __webpack_require__(187);
-var gOPS = __webpack_require__(285);
-var pIE = __webpack_require__(268);
+var gOPS = __webpack_require__(286);
+var pIE = __webpack_require__(269);
 module.exports = function (it) {
   var result = getKeys(it);
   var getSymbols = gOPS.f;
@@ -102532,7 +102532,7 @@ module.exports = function fill(value /* , start = 0, end = @length */) {
 var ctx = __webpack_require__(165);
 var invoke = __webpack_require__(1097);
 var html = __webpack_require__(447);
-var cel = __webpack_require__(284);
+var cel = __webpack_require__(285);
 var global = __webpack_require__(72);
 var process = global.process;
 var setTask = global.setImmediate;
@@ -107128,7 +107128,7 @@ __webpack_require__(15);
 
 __webpack_require__(3);
 
-var uuid = _interopRequireWildcard(__webpack_require__(308));
+var uuid = _interopRequireWildcard(__webpack_require__(309));
 
 var _Client = _interopRequireDefault(__webpack_require__(536));
 
@@ -107925,7 +107925,7 @@ exports.__esModule = true;
 
 var _AsyncUtils = __webpack_require__(4012);
 
-var _PathUtils = __webpack_require__(296);
+var _PathUtils = __webpack_require__(297);
 
 var _runTransitionHook = __webpack_require__(867);
 
@@ -108122,7 +108122,7 @@ var _DOMUtils = __webpack_require__(551);
 
 var _DOMStateStorage = __webpack_require__(1347);
 
-var _PathUtils = __webpack_require__(296);
+var _PathUtils = __webpack_require__(297);
 
 var _ExecutionEnvironment = __webpack_require__(869);
 
@@ -108496,7 +108496,7 @@ module.exports = function (key) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var core = __webpack_require__(168);
-var global = __webpack_require__(298);
+var global = __webpack_require__(299);
 var SHARED = '__core-js_shared__';
 var store = global[SHARED] || (global[SHARED] = {});
 
@@ -108603,7 +108603,7 @@ module.exports = Object.create || function create(O, Properties) {
 
 var def = __webpack_require__(343).f;
 var has = __webpack_require__(344);
-var TAG = __webpack_require__(274)('toStringTag');
+var TAG = __webpack_require__(275)('toStringTag');
 
 module.exports = function (it, tag, stat) {
   if (it && !has(it = stat ? it : it.prototype, TAG)) def(it, TAG, { configurable: true, value: tag });
@@ -108615,10 +108615,10 @@ module.exports = function (it, tag, stat) {
 /***/ (function(module, exports, __webpack_require__) {
 
 __webpack_require__(4087);
-var global = __webpack_require__(298);
+var global = __webpack_require__(299);
 var hide = __webpack_require__(392);
 var Iterators = __webpack_require__(473);
-var TO_STRING_TAG = __webpack_require__(274)('toStringTag');
+var TO_STRING_TAG = __webpack_require__(275)('toStringTag');
 
 var DOMIterables = ('CSSRuleList,CSSStyleDeclaration,CSSValueList,ClientRectList,DOMRectList,DOMStringList,' +
   'DOMTokenList,DataTransferItemList,FileList,HTMLAllCollection,HTMLCollection,HTMLFormElement,HTMLSelectElement,' +
@@ -108639,14 +108639,14 @@ for (var i = 0; i < DOMIterables.length; i++) {
 /* 890 */
 /***/ (function(module, exports, __webpack_require__) {
 
-exports.f = __webpack_require__(274);
+exports.f = __webpack_require__(275);
 
 
 /***/ }),
 /* 891 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var global = __webpack_require__(298);
+var global = __webpack_require__(299);
 var core = __webpack_require__(168);
 var LIBRARY = __webpack_require__(554);
 var wksExt = __webpack_require__(890);
@@ -108669,7 +108669,7 @@ var has = __webpack_require__(344);
 var IE8_DOM_DEFINE = __webpack_require__(1357);
 var gOPD = Object.getOwnPropertyDescriptor;
 
-exports.f = __webpack_require__(299) ? gOPD : function getOwnPropertyDescriptor(O, P) {
+exports.f = __webpack_require__(300) ? gOPD : function getOwnPropertyDescriptor(O, P) {
   O = toIObject(O);
   P = toPrimitive(P, true);
   if (IE8_DOM_DEFINE) try {
@@ -109918,7 +109918,7 @@ __webpack_require__.r(__webpack_exports__);
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _breakpointList__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(281);
+/* harmony import */ var _breakpointList__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(282);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "b", function() { return _breakpointList__WEBPACK_IMPORTED_MODULE_0__["a"]; });
 
 /* harmony import */ var _getMatchDetail__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1435);
@@ -111729,7 +111729,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 var events_1 = __webpack_require__(103);
 var Constants_1 = __webpack_require__(160);
 var Enums_1 = __webpack_require__(116);
-var Grammar_1 = __webpack_require__(276);
+var Grammar_1 = __webpack_require__(277);
 var Transactions_1 = __webpack_require__(592);
 var Utils_1 = __webpack_require__(178);
 var ServerContext = /** @class */ (function (_super) {
@@ -112419,7 +112419,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports["default"] = exports.parseNumber = parseNumber;
 
-var _phoneNumber = __webpack_require__(294);
+var _phoneNumber = __webpack_require__(295);
 
 function parseNumber(_ref) {
   var phoneNumber = _ref.phoneNumber,
@@ -113485,11 +113485,11 @@ var CharacterMetadata = __webpack_require__(194);
 var ContentBlock = __webpack_require__(353);
 var ContentBlockNode = __webpack_require__(212);
 var DraftEntity = __webpack_require__(607);
-var DraftFeatureFlags = __webpack_require__(304);
+var DraftFeatureFlags = __webpack_require__(305);
 var Immutable = __webpack_require__(68);
 var SelectionState = __webpack_require__(408);
 
-var generateRandomKey = __webpack_require__(278);
+var generateRandomKey = __webpack_require__(279);
 var sanitizeDraftText = __webpack_require__(973);
 
 var List = Immutable.List,
@@ -114464,7 +114464,7 @@ var _interopRequireDefault = __webpack_require__(92);
 exports.__esModule = true;
 exports.default = exports.animationEnd = exports.animationDelay = exports.animationTiming = exports.animationDuration = exports.animationName = exports.transitionEnd = exports.transitionDuration = exports.transitionDelay = exports.transitionTiming = exports.transitionProperty = exports.transform = void 0;
 
-var _inDOM = _interopRequireDefault(__webpack_require__(302));
+var _inDOM = _interopRequireDefault(__webpack_require__(303));
 
 var transform = 'transform';
 exports.transform = transform;
@@ -115671,14 +115671,14 @@ var withDeprecatedCheck = __webpack_require__(220);
 var DateBorder = __webpack_require__(648);
 
 // EXTERNAL MODULE: ./node_modules/lodash/uniqueId.js
-var uniqueId = __webpack_require__(262);
+var uniqueId = __webpack_require__(263);
 var uniqueId_default = /*#__PURE__*/__webpack_require__.n(uniqueId);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/hooks/useA11yKeyEvent/useA11yKeyEvent.js
 var useA11yKeyEvent = __webpack_require__(1015);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/DeleteCircle.js
-var DeleteCircle = __webpack_require__(257);
+var DeleteCircle = __webpack_require__(258);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/IconButton.js + 1 modules
 var IconButton = __webpack_require__(324);
@@ -116045,13 +116045,13 @@ var styles_focusVisible = __webpack_require__(323);
 var flexCenter = __webpack_require__(1396);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButtonGroup/IconButtonGroup.js + 1 modules
 var IconButtonGroup = __webpack_require__(1692);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/utils/IconButtonUtils.js
-var IconButtonUtils = __webpack_require__(265);
+var IconButtonUtils = __webpack_require__(266);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Icon/Icon.js + 2 modules
 var Icon = __webpack_require__(514);
@@ -116846,7 +116846,7 @@ var useRefState = __webpack_require__(1390);
 var useChange = __webpack_require__(1391);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/ArrowDown.js
-var ArrowDown = __webpack_require__(256);
+var ArrowDown = __webpack_require__(257);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/ArrowUp.js
 var ArrowUp = __webpack_require__(422);
@@ -129481,7 +129481,7 @@ exports["default"] = void 0;
 
 __webpack_require__(22);
 
-__webpack_require__(287);
+__webpack_require__(288);
 
 __webpack_require__(33);
 
@@ -138862,7 +138862,7 @@ var mergeClasses = __webpack_require__(5487);
 var slicedToArray = __webpack_require__(110);
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/typeof.js
-var esm_typeof = __webpack_require__(280);
+var esm_typeof = __webpack_require__(281);
 
 // EXTERNAL MODULE: ./node_modules/@material-ui/core/node_modules/react-is/index.js
 var react_is = __webpack_require__(347);
@@ -139808,7 +139808,7 @@ var styled_components = __webpack_require__(51);
 var withDeprecatedCheck = __webpack_require__(220);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/DeleteCircle.js
-var DeleteCircle = __webpack_require__(257);
+var DeleteCircle = __webpack_require__(258);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Forms/Form/Form/FormContext.js
 var FormContext = __webpack_require__(421);
@@ -140986,8 +140986,8 @@ __webpack_require__(204)('isFrozen', function ($isFrozen) {
 // 19.1.2.1 Object.assign(target, source, ...)
 var DESCRIPTORS = __webpack_require__(94);
 var getKeys = __webpack_require__(187);
-var gOPS = __webpack_require__(285);
-var pIE = __webpack_require__(268);
+var gOPS = __webpack_require__(286);
+var pIE = __webpack_require__(269);
 var toObject = __webpack_require__(135);
 var IObject = __webpack_require__(225);
 var $assign = Object.assign;
@@ -141315,7 +141315,7 @@ module.exports = [].copyWithin || function copyWithin(target /* = 0 */, start /*
 // 21.2.5.3 get RegExp.prototype.flags()
 if (__webpack_require__(94) && /./g.flags != 'g') __webpack_require__(100).f(RegExp.prototype, 'flags', {
   configurable: true,
-  get: __webpack_require__(291)
+  get: __webpack_require__(292)
 });
 
 
@@ -141671,7 +141671,7 @@ module.exports = function (that, maxLength, fillString, left) {
 var DESCRIPTORS = __webpack_require__(94);
 var getKeys = __webpack_require__(187);
 var toIObject = __webpack_require__(129);
-var isEnum = __webpack_require__(268).f;
+var isEnum = __webpack_require__(269).f;
 module.exports = function (isEntries) {
   return function (it) {
     var O = toIObject(it);
@@ -147576,7 +147576,7 @@ __webpack_require__(8);
 
 __webpack_require__(28);
 
-__webpack_require__(270);
+__webpack_require__(271);
 
 __webpack_require__(1094);
 
@@ -148251,7 +148251,7 @@ __webpack_require__(3);
 
 __webpack_require__(11);
 
-__webpack_require__(270);
+__webpack_require__(271);
 
 var _ramda = __webpack_require__(67);
 
@@ -166075,7 +166075,7 @@ module.exports = function (fn, that, length) {
 /* 1357 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = !__webpack_require__(299) && !__webpack_require__(395)(function () {
+module.exports = !__webpack_require__(300) && !__webpack_require__(395)(function () {
   return Object.defineProperty(__webpack_require__(1358)('div'), 'a', { get: function () { return 7; } }).a != 7;
 });
 
@@ -166085,7 +166085,7 @@ module.exports = !__webpack_require__(299) && !__webpack_require__(395)(function
 /***/ (function(module, exports, __webpack_require__) {
 
 var isObject = __webpack_require__(394);
-var document = __webpack_require__(298).document;
+var document = __webpack_require__(299).document;
 // typeof document.createElement is 'object' in old IE
 var is = isObject(document) && isObject(document.createElement);
 module.exports = function (it) {
@@ -166142,7 +166142,7 @@ var Iterators = __webpack_require__(473);
 var $iterCreate = __webpack_require__(4084);
 var setToStringTag = __webpack_require__(888);
 var getPrototypeOf = __webpack_require__(1363);
-var ITERATOR = __webpack_require__(274)('iterator');
+var ITERATOR = __webpack_require__(275)('iterator');
 var BUGGY = !([].keys && 'next' in [].keys()); // Safari has buggy iterators w/o `next`
 var FF_ITERATOR = '@@iterator';
 var KEYS = 'keys';
@@ -166877,7 +166877,7 @@ var Stack = __webpack_require__(1372),
     isArray = __webpack_require__(183),
     isBuffer = __webpack_require__(901),
     isMap = __webpack_require__(4172),
-    isObject = __webpack_require__(275),
+    isObject = __webpack_require__(276),
     isSet = __webpack_require__(4174),
     keys = __webpack_require__(561),
     keysIn = __webpack_require__(908);
@@ -169559,7 +169559,7 @@ var templateObject_1;
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(51);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(112);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(157);
-/* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(263);
+/* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(264);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(682);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(237);
 /* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(151);
@@ -170429,7 +170429,7 @@ performance) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return getMatchDetail; });
-/* harmony import */ var _breakpointList__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(281);
+/* harmony import */ var _breakpointList__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(282);
 var __assign = (undefined && undefined.__assign) || function () {
     __assign = Object.assign || function(t) {
         for (var s, i = 1, n = arguments.length; i < n; i++) {
@@ -171503,7 +171503,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 var pubnub_1 = __importDefault(__webpack_require__(1451));
-var sdk_1 = __webpack_require__(260);
+var sdk_1 = __webpack_require__(261);
 // detect ISO 8601 format string with +00[:00] timezone notations
 var ISO_REG_EXP = /(\+[\d]{2}):?([\d]{2})?$/;
 var buildIEFriendlyString = function (match, $1, $2) { return $1 + ":" + ($2 || '00'); };
@@ -172885,7 +172885,7 @@ function serializer(replacer, cycleReplacer) {
 /* harmony import */ var _ringcentral_integration_core__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(_ringcentral_integration_core__WEBPACK_IMPORTED_MODULE_12__);
 /* harmony import */ var _ringcentral_integration_commons_lib_di__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(26);
 /* harmony import */ var _ringcentral_integration_commons_lib_di__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(_ringcentral_integration_commons_lib_di__WEBPACK_IMPORTED_MODULE_13__);
-/* harmony import */ var _ringcentral_integration_commons_modules_DataFetcherV2__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(279);
+/* harmony import */ var _ringcentral_integration_commons_modules_DataFetcherV2__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(280);
 /* harmony import */ var _ringcentral_integration_commons_modules_DataFetcherV2__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(_ringcentral_integration_commons_modules_DataFetcherV2__WEBPACK_IMPORTED_MODULE_14__);
 /* harmony import */ var _ringcentral_integration_commons_lib_contactHelper__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(216);
 /* harmony import */ var _ringcentral_integration_commons_lib_contactHelper__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(_ringcentral_integration_commons_lib_contactHelper__WEBPACK_IMPORTED_MODULE_15__);
@@ -173149,9 +173149,9 @@ exports.SessionStatus = Enums_1.SessionStatus;
 exports.TransactionStatus = Enums_1.TransactionStatus;
 exports.TypeStrings = Enums_1.TypeStrings;
 exports.UAStatus = Enums_1.UAStatus;
-var Exceptions_1 = __webpack_require__(301);
+var Exceptions_1 = __webpack_require__(302);
 exports.Exceptions = Exceptions_1.Exceptions;
-var Grammar_1 = __webpack_require__(276);
+var Grammar_1 = __webpack_require__(277);
 exports.Grammar = Grammar_1.Grammar;
 var LoggerFactory_1 = __webpack_require__(1466);
 exports.LoggerFactory = LoggerFactory_1.LoggerFactory;
@@ -173574,7 +173574,7 @@ exports.Logger = Logger;
 
 Object.defineProperty(exports, "__esModule", { value: true });
 var Enums_1 = __webpack_require__(116);
-var Grammar_1 = __webpack_require__(276);
+var Grammar_1 = __webpack_require__(277);
 var SIPMessage_1 = __webpack_require__(351);
 // SIP.Parser = Parser;
 /**
@@ -173839,7 +173839,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 var ClientContext_1 = __webpack_require__(402);
 var Constants_1 = __webpack_require__(160);
 var Enums_1 = __webpack_require__(116);
-var Exceptions_1 = __webpack_require__(301);
+var Exceptions_1 = __webpack_require__(302);
 var SIPMessage_1 = __webpack_require__(351);
 var Utils_1 = __webpack_require__(178);
 /**
@@ -174122,8 +174122,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 var ClientContext_1 = __webpack_require__(402);
 var Constants_1 = __webpack_require__(160);
 var Enums_1 = __webpack_require__(116);
-var Exceptions_1 = __webpack_require__(301);
-var Grammar_1 = __webpack_require__(276);
+var Exceptions_1 = __webpack_require__(302);
+var Grammar_1 = __webpack_require__(277);
 var Utils_1 = __webpack_require__(178);
 /**
  * Configuration load.
@@ -174770,8 +174770,8 @@ var ClientContext_1 = __webpack_require__(402);
 var Constants_1 = __webpack_require__(160);
 var Dialogs_1 = __webpack_require__(945);
 var Enums_1 = __webpack_require__(116);
-var Exceptions_1 = __webpack_require__(301);
-var Grammar_1 = __webpack_require__(276);
+var Exceptions_1 = __webpack_require__(302);
+var Grammar_1 = __webpack_require__(277);
 var RequestSender_1 = __webpack_require__(591);
 var ServerContext_1 = __webpack_require__(946);
 var DTMF_1 = __webpack_require__(4438);
@@ -177167,8 +177167,8 @@ var ClientContext_1 = __webpack_require__(402);
 var Constants_1 = __webpack_require__(160);
 var DigestAuthentication_1 = __webpack_require__(1465);
 var Enums_1 = __webpack_require__(116);
-var Exceptions_1 = __webpack_require__(301);
-var Grammar_1 = __webpack_require__(276);
+var Exceptions_1 = __webpack_require__(302);
+var Grammar_1 = __webpack_require__(277);
 var LoggerFactory_1 = __webpack_require__(1466);
 var Parser_1 = __webpack_require__(1467);
 var PublishContext_1 = __webpack_require__(1468);
@@ -178301,7 +178301,7 @@ var __extends = (this && this.__extends) || (function () {
 Object.defineProperty(exports, "__esModule", { value: true });
 var events_1 = __webpack_require__(103);
 var Enums_1 = __webpack_require__(116);
-var Exceptions_1 = __webpack_require__(301);
+var Exceptions_1 = __webpack_require__(302);
 var Utils_1 = __webpack_require__(178);
 var Modifiers = __webpack_require__(947);
 var SessionDescriptionHandlerObserver_1 = __webpack_require__(4439);
@@ -178941,8 +178941,8 @@ var __extends = (this && this.__extends) || (function () {
 })();
 Object.defineProperty(exports, "__esModule", { value: true });
 var Enums_1 = __webpack_require__(116);
-var Exceptions_1 = __webpack_require__(301);
-var Grammar_1 = __webpack_require__(276);
+var Exceptions_1 = __webpack_require__(302);
+var Grammar_1 = __webpack_require__(277);
 var Transport_1 = __webpack_require__(1473);
 var Utils_1 = __webpack_require__(178);
 var TransportStatus;
@@ -181006,7 +181006,7 @@ var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
 var _classnames = _interopRequireDefault(__webpack_require__(25));
 
-var _DropdownSelect = _interopRequireDefault(__webpack_require__(273));
+var _DropdownSelect = _interopRequireDefault(__webpack_require__(274));
 
 var _styles = _interopRequireDefault(__webpack_require__(4496));
 
@@ -182193,7 +182193,7 @@ var _Transfer = _interopRequireDefault(__webpack_require__(875));
 
 var _Flip = _interopRequireDefault(__webpack_require__(1500));
 
-var _End = _interopRequireDefault(__webpack_require__(297));
+var _End = _interopRequireDefault(__webpack_require__(298));
 
 var _Combine = _interopRequireDefault(__webpack_require__(1501));
 
@@ -183011,7 +183011,7 @@ exports["default"] = _default;
 
 // getting tag from 19.1.3.6 Object.prototype.toString()
 var cof = __webpack_require__(879);
-var TAG = __webpack_require__(274)('toStringTag');
+var TAG = __webpack_require__(275)('toStringTag');
 // ES3 wrong here
 var ARG = cof(function () { return arguments; }()) == 'Arguments';
 
@@ -183713,7 +183713,7 @@ var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
 var _classnames = _interopRequireDefault(__webpack_require__(25));
 
-var _IconLine = _interopRequireDefault(__webpack_require__(255));
+var _IconLine = _interopRequireDefault(__webpack_require__(256));
 
 var _styles = _interopRequireDefault(__webpack_require__(4642));
 
@@ -184092,7 +184092,7 @@ var _EntityModal = _interopRequireDefault(__webpack_require__(4673));
 
 var _LogButton = _interopRequireDefault(__webpack_require__(1518));
 
-var _Modal = _interopRequireDefault(__webpack_require__(254));
+var _Modal = _interopRequireDefault(__webpack_require__(255));
 
 var _i18n = _interopRequireDefault(__webpack_require__(4679));
 
@@ -186294,7 +186294,7 @@ module.exports = __webpack_require__.p + "images/emojione_20091615e0f857eedd4876
 var ContentBlockNode = __webpack_require__(212);
 var Immutable = __webpack_require__(68);
 
-var generateRandomKey = __webpack_require__(278);
+var generateRandomKey = __webpack_require__(279);
 
 var OrderedMap = Immutable.OrderedMap;
 
@@ -188255,7 +188255,7 @@ var ContentBlock = __webpack_require__(353);
 var ContentBlockNode = __webpack_require__(212);
 var DefaultDraftBlockRenderMap = __webpack_require__(975);
 var DraftEntity = __webpack_require__(607);
-var DraftFeatureFlags = __webpack_require__(304);
+var DraftFeatureFlags = __webpack_require__(305);
 var Immutable = __webpack_require__(68);
 
 var _require = __webpack_require__(68),
@@ -188264,7 +188264,7 @@ var _require = __webpack_require__(68),
 var URI = __webpack_require__(5004);
 
 var cx = __webpack_require__(409);
-var generateRandomKey = __webpack_require__(278);
+var generateRandomKey = __webpack_require__(279);
 var getSafeBodyFromHTML = __webpack_require__(1572);
 var invariant = __webpack_require__(102);
 var sanitizeDraftText = __webpack_require__(973);
@@ -189484,7 +189484,7 @@ var _ActionMenu = _interopRequireDefault(__webpack_require__(1577));
 
 var _CircleButton = _interopRequireDefault(__webpack_require__(192));
 
-var _End = _interopRequireDefault(__webpack_require__(297));
+var _End = _interopRequireDefault(__webpack_require__(298));
 
 var _Answer = _interopRequireDefault(__webpack_require__(470));
 
@@ -190563,7 +190563,7 @@ var _callDirections = _interopRequireDefault(__webpack_require__(98));
 
 var _CircleButton = _interopRequireDefault(__webpack_require__(192));
 
-var _End = _interopRequireDefault(__webpack_require__(297));
+var _End = _interopRequireDefault(__webpack_require__(298));
 
 var _Button = __webpack_require__(137);
 
@@ -190981,7 +190981,7 @@ var _interopRequireDefault = __webpack_require__(92);
 exports.__esModule = true;
 exports.default = void 0;
 
-var _inDOM = _interopRequireDefault(__webpack_require__(302));
+var _inDOM = _interopRequireDefault(__webpack_require__(303));
 
 var on = function on() {};
 
@@ -191016,7 +191016,7 @@ var _interopRequireDefault = __webpack_require__(92);
 exports.__esModule = true;
 exports.default = void 0;
 
-var _inDOM = _interopRequireDefault(__webpack_require__(302));
+var _inDOM = _interopRequireDefault(__webpack_require__(303));
 
 var off = function off() {};
 
@@ -191046,7 +191046,7 @@ var _interopRequireDefault = __webpack_require__(92);
 exports.__esModule = true;
 exports.default = void 0;
 
-var _inDOM = _interopRequireDefault(__webpack_require__(302));
+var _inDOM = _interopRequireDefault(__webpack_require__(303));
 
 var _default = function () {
   // HTML DOM and SVG DOM may have different support levels,
@@ -215088,7 +215088,7 @@ var flexCenter = __webpack_require__(1396);
 var focusVisible = __webpack_require__(323);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // CONCATENATED MODULE: ./node_modules/@ringcentral/juno/es6/components/DnD/DragHandle/styles/StyledDragHandle.js
 var StyledDragHandle_makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
@@ -215636,7 +215636,7 @@ StepLabel_StepLabel.muiName = 'StepLabel';
   name: 'MuiStepLabel'
 })(StepLabel_StepLabel));
 // EXTERNAL MODULE: ./node_modules/@material-ui/core/esm/utils/isMuiElement.js
-var isMuiElement = __webpack_require__(259);
+var isMuiElement = __webpack_require__(260);
 
 // CONCATENATED MODULE: ./node_modules/@material-ui/core/esm/StepButton/StepButton.js
 
@@ -215777,7 +215777,7 @@ var StepIconStyle_templateObject_1;
 var flexCenter = __webpack_require__(1396);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Icon/Icon.js + 2 modules
 var Icon = __webpack_require__(514);
@@ -219162,7 +219162,7 @@ var nonTouchHoverMedia = __webpack_require__(237);
 var palette = __webpack_require__(112);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/shadows.js
 var shadows = __webpack_require__(507);
@@ -219171,7 +219171,7 @@ var shadows = __webpack_require__(507);
 var px = __webpack_require__(202);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/utils/IconButtonUtils.js
-var IconButtonUtils = __webpack_require__(265);
+var IconButtonUtils = __webpack_require__(266);
 
 // CONCATENATED MODULE: ./node_modules/@ringcentral/juno/es6/components/Card/CardSelectionArea/utils/CardSelectionAreaUtils.js
 
@@ -219378,7 +219378,7 @@ var useDebounce = __webpack_require__(512);
 var styled_components = __webpack_require__(51);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/utils/IconButtonUtils.js
-var IconButtonUtils = __webpack_require__(265);
+var IconButtonUtils = __webpack_require__(266);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/VisuallyHidden/VisuallyHidden.js
 var VisuallyHidden = __webpack_require__(1020);
@@ -220250,7 +220250,7 @@ var isString = __webpack_require__(363);
 var isString_default = /*#__PURE__*/__webpack_require__.n(isString);
 
 // EXTERNAL MODULE: ./node_modules/lodash/uniqueId.js
-var uniqueId = __webpack_require__(262);
+var uniqueId = __webpack_require__(263);
 var uniqueId_default = /*#__PURE__*/__webpack_require__.n(uniqueId);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/hooks/useResultRef/useResultRef.js
@@ -221375,7 +221375,7 @@ var useForkRef = __webpack_require__(677);
 var styled_components = __webpack_require__(51);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/ArrowDown.js
-var ArrowDown = __webpack_require__(256);
+var ArrowDown = __webpack_require__(257);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/ArrowUp.js
 var ArrowUp = __webpack_require__(422);
@@ -221509,7 +221509,7 @@ var StyledTextField = Object(styled_components["f" /* default */])(_StyledTextFi
 var StyledTextField_templateObject_1;
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/shadows.js
 var shadows = __webpack_require__(507);
@@ -223267,7 +223267,7 @@ var CircularProgress = __webpack_require__(1673);
 var newPalette = __webpack_require__(79);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/typography.js
 var typography = __webpack_require__(508);
@@ -224181,7 +224181,7 @@ var combineProps = __webpack_require__(321);
 var styled_components = __webpack_require__(51);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/typography.js
 var typography = __webpack_require__(508);
@@ -224395,7 +224395,7 @@ var templateObject_1;
 var newPalette = __webpack_require__(79);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/typography.js
 var typography = __webpack_require__(508);
@@ -226965,7 +226965,7 @@ var CustomIconPropsGetter = __webpack_require__(5293);
 var px = __webpack_require__(202);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/utils/IconButtonUtils.js
-var IconButtonUtils = __webpack_require__(265);
+var IconButtonUtils = __webpack_require__(266);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Forms/utils/checkedStyles.js
 var checkedStyles = __webpack_require__(5294);
@@ -227112,7 +227112,7 @@ var classnames = __webpack_require__(25);
 var classnames_default = /*#__PURE__*/__webpack_require__.n(classnames);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/widgets/components/Modal/index.js
-var Modal = __webpack_require__(254);
+var Modal = __webpack_require__(255);
 var Modal_default = /*#__PURE__*/__webpack_require__.n(Modal);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/widgets/components/TextInput/index.js
@@ -228013,7 +228013,7 @@ var newPalette = __webpack_require__(79);
 var isRcElement = __webpack_require__(683);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/focusVisible.js
 var styles_focusVisible = __webpack_require__(323);
@@ -229027,7 +229027,7 @@ var combineProps = __webpack_require__(321);
 var styled_components = __webpack_require__(51);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var styles_radius = __webpack_require__(263);
+var styles_radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Paper/Paper.js + 2 modules
 var Paper_Paper = __webpack_require__(1668);
@@ -229212,7 +229212,7 @@ var utils_classes = __webpack_require__(123);
 var RcInlineEditableClasses = Object(utils_classes["a" /* RcClasses */])(['label', 'placeholder', 'textField', 'saving'], 'RcInlineEditable');
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // CONCATENATED MODULE: ./node_modules/@ringcentral/juno/es6/components/InlineEditable/styles/textFieldStyle.js
 var __makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
@@ -229907,7 +229907,7 @@ var withDeprecatedCheck = __webpack_require__(220);
 var newPalette = __webpack_require__(79);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var styles_radius = __webpack_require__(263);
+var styles_radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/spacing.js
 var spacing = __webpack_require__(157);
@@ -230022,7 +230022,7 @@ var withDeprecatedCheck = __webpack_require__(220);
 var Icon = __webpack_require__(514);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/newPalette.js
 var newPalette = __webpack_require__(79);
@@ -230594,7 +230594,7 @@ var isRcElement = __webpack_require__(683);
 var styled_components = __webpack_require__(51);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/icon/DeleteCircle.js
-var DeleteCircle = __webpack_require__(257);
+var DeleteCircle = __webpack_require__(258);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/IconButton.js + 1 modules
 var IconButton = __webpack_require__(324);
@@ -230609,7 +230609,7 @@ var fakeBorder = __webpack_require__(682);
 var spacing = __webpack_require__(157);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/ellipsis.js
 var ellipsis = __webpack_require__(1407);
@@ -231631,7 +231631,7 @@ var CardContext = __webpack_require__(427);
 var newPalette = __webpack_require__(79);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Card/CardHoverActions/utils/CardHoverActionsUtils.js
 var CardHoverActionsUtils = __webpack_require__(5494);
@@ -233351,7 +233351,7 @@ var useResizeObserver = __webpack_require__(1026);
 var ResponsiveContext = __webpack_require__(1429);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/contexts/ResponsiveContext/breakpointList.js
-var breakpointList = __webpack_require__(281);
+var breakpointList = __webpack_require__(282);
 
 // CONCATENATED MODULE: ./node_modules/@ringcentral/juno/es6/components/Responsive/utils/getMatchedBreakpoint.js
 var __read = (undefined && undefined.__read) || function (o, n) {
@@ -234566,7 +234566,7 @@ var spacing = __webpack_require__(157);
 var px = __webpack_require__(202);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var radius = __webpack_require__(263);
+var radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/fakeBorder.js
 var fakeBorder = __webpack_require__(682);
@@ -236678,7 +236678,7 @@ var styled_components = __webpack_require__(51);
 var spacing = __webpack_require__(157);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var styles_radius = __webpack_require__(263);
+var styles_radius = __webpack_require__(264);
 
 // CONCATENATED MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButtonGroup/styles/IconButtonGroupStyle.js
 var __makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
@@ -238496,7 +238496,7 @@ __webpack_require__(117);
 
 __webpack_require__(40);
 
-__webpack_require__(287);
+__webpack_require__(288);
 
 __webpack_require__(33);
 
@@ -239499,7 +239499,7 @@ var _selector = __webpack_require__(95);
 
 var _callLogHelpers = __webpack_require__(191);
 
-var _webphoneHelper = __webpack_require__(309);
+var _webphoneHelper = __webpack_require__(254);
 
 var _helpers = __webpack_require__(862);
 
@@ -241930,7 +241930,7 @@ __webpack_require__(136);
 
 __webpack_require__(244);
 
-var uuid = _interopRequireWildcard(__webpack_require__(308));
+var uuid = _interopRequireWildcard(__webpack_require__(309));
 
 var _RcModule2 = _interopRequireDefault(__webpack_require__(83));
 
@@ -242984,7 +242984,7 @@ var _ObjectMap = __webpack_require__(27);
 
 var _presenceStatus = __webpack_require__(433);
 
-var _subscriptionFilters = _interopRequireDefault(__webpack_require__(272));
+var _subscriptionFilters = _interopRequireDefault(__webpack_require__(273));
 
 var _callLogHelpers = __webpack_require__(191);
 
@@ -243000,7 +243000,7 @@ var _proxify = _interopRequireDefault(__webpack_require__(61));
 
 var _selector = __webpack_require__(95);
 
-var _dndStatus = _interopRequireDefault(__webpack_require__(283));
+var _dndStatus = _interopRequireDefault(__webpack_require__(284));
 
 var _getPresenceReducer = __webpack_require__(3944);
 
@@ -244332,7 +244332,7 @@ __webpack_require__(33);
 
 var _ramda = __webpack_require__(67);
 
-var _subscriptionFilters = _interopRequireDefault(__webpack_require__(272));
+var _subscriptionFilters = _interopRequireDefault(__webpack_require__(273));
 
 var _subscriptionHints = _interopRequireDefault(__webpack_require__(549));
 
@@ -245178,7 +245178,7 @@ __webpack_require__(33);
 
 __webpack_require__(54);
 
-var _phoneNumber = __webpack_require__(294);
+var _phoneNumber = __webpack_require__(295);
 
 var _RcModule2 = _interopRequireDefault(__webpack_require__(83));
 
@@ -246100,7 +246100,7 @@ exports["default"] = void 0;
 
 __webpack_require__(54);
 
-__webpack_require__(287);
+__webpack_require__(288);
 
 __webpack_require__(33);
 
@@ -248038,7 +248038,7 @@ __webpack_require__(54);
 
 __webpack_require__(22);
 
-__webpack_require__(288);
+__webpack_require__(289);
 
 __webpack_require__(33);
 
@@ -248582,11 +248582,11 @@ __webpack_require__(22);
 
 __webpack_require__(115);
 
-__webpack_require__(288);
+__webpack_require__(289);
 
 __webpack_require__(33);
 
-var _background = _interopRequireDefault(__webpack_require__(295));
+var _background = _interopRequireDefault(__webpack_require__(296));
 
 var _RcModule2 = _interopRequireDefault(__webpack_require__(83));
 
@@ -249053,7 +249053,7 @@ __webpack_require__(3);
 
 __webpack_require__(11);
 
-__webpack_require__(289);
+__webpack_require__(290);
 
 __webpack_require__(10);
 
@@ -249065,11 +249065,11 @@ __webpack_require__(73);
 
 __webpack_require__(33);
 
-__webpack_require__(288);
+__webpack_require__(289);
 
 var _moduleStatuses = _interopRequireDefault(__webpack_require__(86));
 
-var _subscriptionFilters = _interopRequireDefault(__webpack_require__(272));
+var _subscriptionFilters = _interopRequireDefault(__webpack_require__(273));
 
 var _syncTypes = _interopRequireDefault(__webpack_require__(416));
 
@@ -251710,7 +251710,7 @@ var _events = __webpack_require__(103);
 
 var _localforage = _interopRequireDefault(__webpack_require__(4004));
 
-var uuid = _interopRequireWildcard(__webpack_require__(308));
+var uuid = _interopRequireWildcard(__webpack_require__(309));
 
 var _MemoryStorage = __webpack_require__(1334);
 
@@ -252165,7 +252165,7 @@ var _invariant2 = _interopRequireDefault(_invariant);
 
 var _LocationUtils = __webpack_require__(391);
 
-var _PathUtils = __webpack_require__(296);
+var _PathUtils = __webpack_require__(297);
 
 var _createHistory = __webpack_require__(868);
 
@@ -257501,7 +257501,7 @@ module.exports = trimEnd;
 /* 1762 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGetTag = __webpack_require__(300),
+var baseGetTag = __webpack_require__(301),
     isObjectLike = __webpack_require__(250);
 
 /** `Object#toString` result references. */
@@ -258171,7 +258171,7 @@ __webpack_require__(33);
 
 var _ramda = __webpack_require__(67);
 
-var _subscriptionFilters = _interopRequireDefault(__webpack_require__(272));
+var _subscriptionFilters = _interopRequireDefault(__webpack_require__(273));
 
 var _subscriptionHints = _interopRequireDefault(__webpack_require__(549));
 
@@ -260349,7 +260349,7 @@ __webpack_require__(14);
 
 __webpack_require__(33);
 
-var _background = _interopRequireDefault(__webpack_require__(295));
+var _background = _interopRequireDefault(__webpack_require__(296));
 
 var _di = __webpack_require__(26);
 
@@ -261861,7 +261861,7 @@ exports["default"] = void 0;
 
 __webpack_require__(33);
 
-var _sdk = __webpack_require__(260);
+var _sdk = __webpack_require__(261);
 
 var _RcModule2 = _interopRequireDefault(__webpack_require__(83));
 
@@ -262180,7 +262180,7 @@ var _proxify = _interopRequireDefault(__webpack_require__(61));
 
 var _presenceStatus = __webpack_require__(433);
 
-var _dndStatus = _interopRequireDefault(__webpack_require__(283));
+var _dndStatus = _interopRequireDefault(__webpack_require__(284));
 
 var _callingModes = _interopRequireDefault(__webpack_require__(252));
 
@@ -262733,7 +262733,7 @@ __webpack_require__(22);
 
 __webpack_require__(54);
 
-__webpack_require__(289);
+__webpack_require__(290);
 
 __webpack_require__(73);
 
@@ -264537,7 +264537,7 @@ var _ringcentralCallControl = __webpack_require__(4401);
 
 var _moduleStatuses = _interopRequireDefault(__webpack_require__(86));
 
-var _subscriptionFilters = _interopRequireDefault(__webpack_require__(272));
+var _subscriptionFilters = _interopRequireDefault(__webpack_require__(273));
 
 var _di = __webpack_require__(26);
 
@@ -269279,7 +269279,7 @@ __webpack_require__(33);
 
 __webpack_require__(10);
 
-__webpack_require__(288);
+__webpack_require__(289);
 
 __webpack_require__(73);
 
@@ -269301,7 +269301,7 @@ var _getCallLogReducer = _interopRequireWildcard(__webpack_require__(4428));
 
 var _sleep = _interopRequireDefault(__webpack_require__(131));
 
-var _subscriptionFilters = _interopRequireDefault(__webpack_require__(272));
+var _subscriptionFilters = _interopRequireDefault(__webpack_require__(273));
 
 var _syncTypes = _interopRequireDefault(__webpack_require__(416));
 
@@ -270211,11 +270211,11 @@ __webpack_require__(14);
 
 __webpack_require__(18);
 
-__webpack_require__(289);
+__webpack_require__(290);
 
 __webpack_require__(115);
 
-__webpack_require__(287);
+__webpack_require__(288);
 
 __webpack_require__(73);
 
@@ -271042,7 +271042,7 @@ var _sessionStatus = _interopRequireDefault(__webpack_require__(170));
 
 var _webphoneErrors = _interopRequireDefault(__webpack_require__(438));
 
-var _webphoneHelper = __webpack_require__(309);
+var _webphoneHelper = __webpack_require__(254);
 
 var _webphoneMessages = _interopRequireDefault(__webpack_require__(1064));
 
@@ -275260,7 +275260,7 @@ var _callingModes = _interopRequireDefault(__webpack_require__(252));
 
 var _sessionStatus = _interopRequireDefault(__webpack_require__(170));
 
-var _webphoneHelper = __webpack_require__(309);
+var _webphoneHelper = __webpack_require__(254);
 
 var _actionTypes = _interopRequireDefault(__webpack_require__(4454));
 
@@ -277129,7 +277129,7 @@ var _RcModule2 = _interopRequireDefault(__webpack_require__(83));
 
 var _di = __webpack_require__(26);
 
-var _background = _interopRequireDefault(__webpack_require__(295));
+var _background = _interopRequireDefault(__webpack_require__(296));
 
 var _proxify = __webpack_require__(61);
 
@@ -281209,7 +281209,7 @@ var _bind = _interopRequireDefault(__webpack_require__(1623));
 
 var _Spinner = _interopRequireDefault(__webpack_require__(414));
 
-var _styles = _interopRequireDefault(__webpack_require__(264));
+var _styles = _interopRequireDefault(__webpack_require__(265));
 
 var _i18n = _interopRequireDefault(__webpack_require__(1043));
 
@@ -285024,7 +285024,7 @@ function increment() {
   return indexCounter;
 }
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/typeof.js
-var esm_typeof = __webpack_require__(280);
+var esm_typeof = __webpack_require__(281);
 
 // EXTERNAL MODULE: ./node_modules/@material-ui/utils/esm/deepmerge.js
 var deepmerge = __webpack_require__(505);
@@ -287183,7 +287183,7 @@ __webpack_require__(3579);
 __webpack_require__(3580);
 __webpack_require__(11);
 __webpack_require__(3581);
-__webpack_require__(270);
+__webpack_require__(271);
 __webpack_require__(3582);
 __webpack_require__(3583);
 __webpack_require__(1094);
@@ -287229,7 +287229,7 @@ __webpack_require__(3614);
 __webpack_require__(3615);
 __webpack_require__(3616);
 __webpack_require__(3617);
-__webpack_require__(287);
+__webpack_require__(288);
 __webpack_require__(13);
 __webpack_require__(3618);
 __webpack_require__(821);
@@ -287251,7 +287251,7 @@ __webpack_require__(3626);
 __webpack_require__(3627);
 __webpack_require__(73);
 __webpack_require__(3628);
-__webpack_require__(288);
+__webpack_require__(289);
 __webpack_require__(36);
 __webpack_require__(3630);
 __webpack_require__(35);
@@ -287263,7 +287263,7 @@ __webpack_require__(115);
 __webpack_require__(10);
 __webpack_require__(40);
 __webpack_require__(23);
-__webpack_require__(289);
+__webpack_require__(290);
 __webpack_require__(3634);
 __webpack_require__(44);
 __webpack_require__(3635);
@@ -287337,7 +287337,7 @@ __webpack_require__(204)('getOwnPropertyDescriptor', function () {
 
 // 19.1.2.9 Object.getPrototypeOf(O)
 var toObject = __webpack_require__(135);
-var $getPrototypeOf = __webpack_require__(269);
+var $getPrototypeOf = __webpack_require__(270);
 
 __webpack_require__(204)('getPrototypeOf', function () {
   return function getPrototypeOf(it) {
@@ -287430,7 +287430,7 @@ $export($export.S, 'Object', { is: __webpack_require__(526) });
 "use strict";
 
 var isObject = __webpack_require__(82);
-var getPrototypeOf = __webpack_require__(269);
+var getPrototypeOf = __webpack_require__(270);
 var HAS_INSTANCE = __webpack_require__(85)('hasInstance');
 var FunctionProto = Function.prototype;
 // 19.2.3.6 Function.prototype[@@hasInstance](V)
@@ -288379,7 +288379,7 @@ var $export = __webpack_require__(43);
 
 $export($export.P, 'Array', { copyWithin: __webpack_require__(1111) });
 
-__webpack_require__(290)('copyWithin');
+__webpack_require__(291)('copyWithin');
 
 
 /***/ }),
@@ -288391,7 +288391,7 @@ var $export = __webpack_require__(43);
 
 $export($export.P, 'Array', { fill: __webpack_require__(827) });
 
-__webpack_require__(290)('fill');
+__webpack_require__(291)('fill');
 
 
 /***/ }),
@@ -288556,7 +288556,7 @@ $export($export.G + $export.W + $export.F * !__webpack_require__(534).ABV, {
 /* 3644 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(271)('Int8', 1, function (init) {
+__webpack_require__(272)('Int8', 1, function (init) {
   return function Int8Array(data, byteOffset, length) {
     return init(this, data, byteOffset, length);
   };
@@ -288567,7 +288567,7 @@ __webpack_require__(271)('Int8', 1, function (init) {
 /* 3645 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(271)('Uint8', 1, function (init) {
+__webpack_require__(272)('Uint8', 1, function (init) {
   return function Uint8Array(data, byteOffset, length) {
     return init(this, data, byteOffset, length);
   };
@@ -288578,7 +288578,7 @@ __webpack_require__(271)('Uint8', 1, function (init) {
 /* 3646 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(271)('Uint8', 1, function (init) {
+__webpack_require__(272)('Uint8', 1, function (init) {
   return function Uint8ClampedArray(data, byteOffset, length) {
     return init(this, data, byteOffset, length);
   };
@@ -288589,7 +288589,7 @@ __webpack_require__(271)('Uint8', 1, function (init) {
 /* 3647 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(271)('Int16', 2, function (init) {
+__webpack_require__(272)('Int16', 2, function (init) {
   return function Int16Array(data, byteOffset, length) {
     return init(this, data, byteOffset, length);
   };
@@ -288600,7 +288600,7 @@ __webpack_require__(271)('Int16', 2, function (init) {
 /* 3648 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(271)('Uint16', 2, function (init) {
+__webpack_require__(272)('Uint16', 2, function (init) {
   return function Uint16Array(data, byteOffset, length) {
     return init(this, data, byteOffset, length);
   };
@@ -288611,7 +288611,7 @@ __webpack_require__(271)('Uint16', 2, function (init) {
 /* 3649 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(271)('Int32', 4, function (init) {
+__webpack_require__(272)('Int32', 4, function (init) {
   return function Int32Array(data, byteOffset, length) {
     return init(this, data, byteOffset, length);
   };
@@ -288622,7 +288622,7 @@ __webpack_require__(271)('Int32', 4, function (init) {
 /* 3650 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(271)('Uint32', 4, function (init) {
+__webpack_require__(272)('Uint32', 4, function (init) {
   return function Uint32Array(data, byteOffset, length) {
     return init(this, data, byteOffset, length);
   };
@@ -288633,7 +288633,7 @@ __webpack_require__(271)('Uint32', 4, function (init) {
 /* 3651 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(271)('Float32', 4, function (init) {
+__webpack_require__(272)('Float32', 4, function (init) {
   return function Float32Array(data, byteOffset, length) {
     return init(this, data, byteOffset, length);
   };
@@ -288644,7 +288644,7 @@ __webpack_require__(271)('Float32', 4, function (init) {
 /* 3652 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(271)('Float64', 8, function (init) {
+__webpack_require__(272)('Float64', 8, function (init) {
   return function Float64Array(data, byteOffset, length) {
     return init(this, data, byteOffset, length);
   };
@@ -288774,7 +288774,7 @@ $export($export.S, 'Reflect', {
 
 // 26.1.8 Reflect.getPrototypeOf(target)
 var $export = __webpack_require__(43);
-var getProto = __webpack_require__(269);
+var getProto = __webpack_require__(270);
 var anObject = __webpack_require__(80);
 
 $export($export.S, 'Reflect', {
@@ -288854,7 +288854,7 @@ $export($export.S, 'Reflect', {
 // 26.1.13 Reflect.set(target, propertyKey, V [, receiver])
 var dP = __webpack_require__(100);
 var gOPD = __webpack_require__(188);
-var getPrototypeOf = __webpack_require__(269);
+var getPrototypeOf = __webpack_require__(270);
 var has = __webpack_require__(128);
 var $export = __webpack_require__(43);
 var createDesc = __webpack_require__(164);
@@ -311772,7 +311772,7 @@ __webpack_require__(10);
 
 __webpack_require__(33);
 
-__webpack_require__(288);
+__webpack_require__(289);
 
 __webpack_require__(18);
 
@@ -313639,7 +313639,7 @@ var _di = __webpack_require__(26);
 
 var _AuthV = __webpack_require__(3884);
 
-var _DataFetcherV = __webpack_require__(279);
+var _DataFetcherV = __webpack_require__(280);
 
 var _permissionsMessages = __webpack_require__(434);
 
@@ -317266,13 +317266,13 @@ var _extensionTypes = __webpack_require__(860);
 
 var _phoneTypes = __webpack_require__(223);
 
-var _subscriptionFilters = __webpack_require__(272);
+var _subscriptionFilters = __webpack_require__(273);
 
 var _di = __webpack_require__(26);
 
 var _fetchList = _interopRequireDefault(__webpack_require__(339));
 
-var _DataFetcherV = __webpack_require__(279);
+var _DataFetcherV = __webpack_require__(280);
 
 var _dec, _dec2, _dec3, _dec4, _class, _class2, _descriptor, _descriptor2, _descriptor3;
 
@@ -317879,7 +317879,7 @@ __webpack_require__(22);
 
 __webpack_require__(77);
 
-__webpack_require__(287);
+__webpack_require__(288);
 
 __webpack_require__(40);
 
@@ -318886,7 +318886,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports["default"] = isValidNumber;
 
-var _phoneNumber = __webpack_require__(294);
+var _phoneNumber = __webpack_require__(295);
 
 var _isBlank = _interopRequireDefault(__webpack_require__(169));
 
@@ -318928,7 +318928,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports["default"] = isNoAreaCode;
 
-var _phoneNumber = __webpack_require__(294);
+var _phoneNumber = __webpack_require__(295);
 
 function isNoAreaCode(input, regionSettings, brandId) {
   var _parse = (0, _phoneNumber.parse)({
@@ -321510,7 +321510,7 @@ var _redux = __webpack_require__(53);
 
 var _ramda = __webpack_require__(67);
 
-var _dndStatus = _interopRequireDefault(__webpack_require__(283));
+var _dndStatus = _interopRequireDefault(__webpack_require__(284));
 
 var _callLogHelpers = __webpack_require__(191);
 
@@ -321869,7 +321869,7 @@ var _ramda = __webpack_require__(67);
 
 var _permissionsMessages = __webpack_require__(434);
 
-var _subscriptionFilters = __webpack_require__(272);
+var _subscriptionFilters = __webpack_require__(273);
 
 var _subscriptionHints = __webpack_require__(549);
 
@@ -321877,7 +321877,7 @@ var _di = __webpack_require__(26);
 
 var _loginStatus = _interopRequireDefault(__webpack_require__(233));
 
-var _DataFetcherV = __webpack_require__(279);
+var _DataFetcherV = __webpack_require__(280);
 
 var _dec, _dec2, _class, _class2;
 
@@ -322193,13 +322193,13 @@ __webpack_require__(33);
 
 var _core = __webpack_require__(63);
 
-var _subscriptionFilters = __webpack_require__(272);
+var _subscriptionFilters = __webpack_require__(273);
 
 var _subscriptionHints = __webpack_require__(549);
 
 var _di = __webpack_require__(26);
 
-var _DataFetcherV = __webpack_require__(279);
+var _DataFetcherV = __webpack_require__(280);
 
 var _permissionsMessages = __webpack_require__(434);
 
@@ -322492,7 +322492,7 @@ __webpack_require__(10);
 
 var _events = __webpack_require__(103);
 
-var uuid = _interopRequireWildcard(__webpack_require__(308));
+var uuid = _interopRequireWildcard(__webpack_require__(309));
 
 var _MemoryStorage = __webpack_require__(1334);
 
@@ -324555,7 +324555,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports["default"] = validateAreaCode;
 
-__webpack_require__(287);
+__webpack_require__(288);
 
 function validateAreaCode(code) {
   if (code === undefined) {
@@ -325550,7 +325550,7 @@ __webpack_require__(190);
 
 __webpack_require__(77);
 
-__webpack_require__(289);
+__webpack_require__(290);
 
 __webpack_require__(15);
 
@@ -325570,7 +325570,7 @@ __webpack_require__(40);
 
 var _events = __webpack_require__(103);
 
-var uuid = _interopRequireWildcard(__webpack_require__(308));
+var uuid = _interopRequireWildcard(__webpack_require__(309));
 
 var _ObjectMap = __webpack_require__(27);
 
@@ -326755,7 +326755,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports["default"] = formatNumber;
 
-var _phoneNumber = __webpack_require__(294);
+var _phoneNumber = __webpack_require__(295);
 
 /**
  * @function
@@ -329138,7 +329138,7 @@ var _ramda = __webpack_require__(67);
 
 var _events = __webpack_require__(103);
 
-var uuid = _interopRequireWildcard(__webpack_require__(308));
+var uuid = _interopRequireWildcard(__webpack_require__(309));
 
 var _core = __webpack_require__(63);
 
@@ -330198,7 +330198,7 @@ __webpack_require__(14);
 
 __webpack_require__(77);
 
-__webpack_require__(288);
+__webpack_require__(289);
 
 __webpack_require__(33);
 
@@ -336722,7 +336722,7 @@ Object.defineProperty(exports, 'go', {
 
 var _LocationUtils = __webpack_require__(391);
 
-var _PathUtils = __webpack_require__(296);
+var _PathUtils = __webpack_require__(297);
 
 var getCurrentLocation = exports.getCurrentLocation = function getCurrentLocation() {
   return (0, _LocationUtils.createLocation)(window.location);
@@ -336773,7 +336773,7 @@ var _DOMUtils = __webpack_require__(551);
 
 var _DOMStateStorage = __webpack_require__(1347);
 
-var _PathUtils = __webpack_require__(296);
+var _PathUtils = __webpack_require__(297);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -338019,7 +338019,7 @@ var _helpers = __webpack_require__(862);
 
 var _callingModes = _interopRequireDefault(__webpack_require__(252));
 
-var _webphoneHelper = __webpack_require__(309);
+var _webphoneHelper = __webpack_require__(254);
 
 var _core = __webpack_require__(63);
 
@@ -338715,11 +338715,11 @@ var _helpers = __webpack_require__(862);
 
 var _sessionStatus = _interopRequireDefault(__webpack_require__(170));
 
-var _webphoneHelper = __webpack_require__(309);
+var _webphoneHelper = __webpack_require__(254);
 
 var _Answer = _interopRequireDefault(__webpack_require__(470));
 
-var _End = _interopRequireDefault(__webpack_require__(297));
+var _End = _interopRequireDefault(__webpack_require__(298));
 
 var _Hold = _interopRequireDefault(__webpack_require__(873));
 
@@ -341455,11 +341455,11 @@ var _core = __webpack_require__(63);
 
 var _di = __webpack_require__(26);
 
-var _background = _interopRequireDefault(__webpack_require__(295));
+var _background = _interopRequireDefault(__webpack_require__(296));
 
 var _proxify = _interopRequireDefault(__webpack_require__(61));
 
-var _phoneNumber = __webpack_require__(294);
+var _phoneNumber = __webpack_require__(295);
 
 var _phoneTypes = __webpack_require__(223);
 
@@ -344140,7 +344140,7 @@ var _InputField = _interopRequireDefault(__webpack_require__(413));
 
 var _TextInput = _interopRequireDefault(__webpack_require__(235));
 
-var _DropdownSelect = _interopRequireDefault(__webpack_require__(273));
+var _DropdownSelect = _interopRequireDefault(__webpack_require__(274));
 
 var _SaveButton = _interopRequireDefault(__webpack_require__(496));
 
@@ -344630,7 +344630,7 @@ module.exports = function (it) {
 "use strict";
 
 // 19.1.2.1 Object.assign(target, source, ...)
-var DESCRIPTORS = __webpack_require__(299);
+var DESCRIPTORS = __webpack_require__(300);
 var getKeys = __webpack_require__(471);
 var gOPS = __webpack_require__(885);
 var pIE = __webpack_require__(556);
@@ -344772,7 +344772,7 @@ var setToStringTag = __webpack_require__(888);
 var IteratorPrototype = {};
 
 // 25.1.2.1.1 %IteratorPrototype%[@@iterator]()
-__webpack_require__(392)(IteratorPrototype, __webpack_require__(274)('iterator'), function () { return this; });
+__webpack_require__(392)(IteratorPrototype, __webpack_require__(275)('iterator'), function () { return this; });
 
 module.exports = function (Constructor, NAME, next) {
   Constructor.prototype = create(IteratorPrototype, { next: descriptor(1, next) });
@@ -344788,7 +344788,7 @@ var dP = __webpack_require__(343);
 var anObject = __webpack_require__(393);
 var getKeys = __webpack_require__(471);
 
-module.exports = __webpack_require__(299) ? Object.defineProperties : function defineProperties(O, Properties) {
+module.exports = __webpack_require__(300) ? Object.defineProperties : function defineProperties(O, Properties) {
   anObject(O);
   var keys = getKeys(Properties);
   var length = keys.length;
@@ -344803,7 +344803,7 @@ module.exports = __webpack_require__(299) ? Object.defineProperties : function d
 /* 4086 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var document = __webpack_require__(298).document;
+var document = __webpack_require__(299).document;
 module.exports = document && document.documentElement;
 
 
@@ -344888,9 +344888,9 @@ module.exports = __webpack_require__(168).Symbol;
 "use strict";
 
 // ECMAScript 6 symbols shim
-var global = __webpack_require__(298);
+var global = __webpack_require__(299);
 var has = __webpack_require__(344);
-var DESCRIPTORS = __webpack_require__(299);
+var DESCRIPTORS = __webpack_require__(300);
 var $export = __webpack_require__(342);
 var redefine = __webpack_require__(1362);
 var META = __webpack_require__(4093).KEY;
@@ -344898,7 +344898,7 @@ var $fails = __webpack_require__(395);
 var shared = __webpack_require__(883);
 var setToStringTag = __webpack_require__(888);
 var uid = __webpack_require__(555);
-var wks = __webpack_require__(274);
+var wks = __webpack_require__(275);
 var wksExt = __webpack_require__(890);
 var wksDefine = __webpack_require__(891);
 var enumKeys = __webpack_require__(4094);
@@ -345720,7 +345720,7 @@ module.exports = function defineProperty(it, key, desc) {
 
 var $export = __webpack_require__(342);
 // 19.1.2.4 / 15.2.3.6 Object.defineProperty(O, P, Attributes)
-$export($export.S + $export.F * !__webpack_require__(299), 'Object', { defineProperty: __webpack_require__(343).f });
+$export($export.S + $export.F * !__webpack_require__(300), 'Object', { defineProperty: __webpack_require__(343).f });
 
 
 /***/ }),
@@ -346028,7 +346028,7 @@ exports["default"] = exports.SpinnerOverlay = void 0;
 
 __webpack_require__(28);
 
-__webpack_require__(270);
+__webpack_require__(271);
 
 __webpack_require__(22);
 
@@ -346488,7 +346488,7 @@ module.exports = stackSet;
 
 var isFunction = __webpack_require__(627),
     isMasked = __webpack_require__(4130),
-    isObject = __webpack_require__(275),
+    isObject = __webpack_require__(276),
     toSource = __webpack_require__(1373);
 
 /**
@@ -346993,7 +346993,7 @@ module.exports = baseTimes;
 /* 4148 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGetTag = __webpack_require__(300),
+var baseGetTag = __webpack_require__(301),
     isObjectLike = __webpack_require__(250);
 
 /** `Object#toString` result references. */
@@ -347041,7 +347041,7 @@ module.exports = stubFalse;
 /* 4150 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGetTag = __webpack_require__(300),
+var baseGetTag = __webpack_require__(301),
     isLength = __webpack_require__(903),
     isObjectLike = __webpack_require__(250);
 
@@ -347178,7 +347178,7 @@ module.exports = baseAssignIn;
 /* 4154 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isObject = __webpack_require__(275),
+var isObject = __webpack_require__(276),
     isPrototype = __webpack_require__(906),
     nativeKeysIn = __webpack_require__(4155);
 
@@ -347642,7 +347642,7 @@ module.exports = initCloneObject;
 /* 4171 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isObject = __webpack_require__(275);
+var isObject = __webpack_require__(276);
 
 /** Built-in value references. */
 var objectCreate = Object.create;
@@ -349088,7 +349088,7 @@ module.exports = now;
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseTrim = __webpack_require__(4205),
-    isObject = __webpack_require__(275),
+    isObject = __webpack_require__(276),
     isSymbol = __webpack_require__(562);
 
 /** Used as references for various `Number` constants. */
@@ -350316,7 +350316,7 @@ module.exports = basePickBy;
 var assignValue = __webpack_require__(899),
     castPath = __webpack_require__(396),
     isIndex = __webpack_require__(902),
-    isObject = __webpack_require__(275),
+    isObject = __webpack_require__(276),
     toKey = __webpack_require__(563);
 
 /**
@@ -359024,7 +359024,7 @@ var _core = __webpack_require__(63);
 
 var _ramda = __webpack_require__(67);
 
-var _background = _interopRequireDefault(__webpack_require__(295));
+var _background = _interopRequireDefault(__webpack_require__(296));
 
 var _di = __webpack_require__(26);
 
@@ -359731,7 +359731,7 @@ exports.infoTitleRenderer = exports.defaultCancelRenderer = exports.defaultOKRen
 
 __webpack_require__(28);
 
-__webpack_require__(270);
+__webpack_require__(271);
 
 __webpack_require__(22);
 
@@ -360155,7 +360155,7 @@ var _i18n = __webpack_require__(42);
 
 var _di = __webpack_require__(26);
 
-var _background = _interopRequireDefault(__webpack_require__(295));
+var _background = _interopRequireDefault(__webpack_require__(296));
 
 var _proxify = __webpack_require__(61);
 
@@ -362413,7 +362413,7 @@ var _ramda = __webpack_require__(67);
 
 var _meetingHelper = __webpack_require__(401);
 
-var _background = _interopRequireDefault(__webpack_require__(295));
+var _background = _interopRequireDefault(__webpack_require__(296));
 
 var _di = __webpack_require__(26);
 
@@ -365614,7 +365614,7 @@ __webpack_require__(40);
 
 __webpack_require__(73);
 
-var uuid = _interopRequireWildcard(__webpack_require__(308));
+var uuid = _interopRequireWildcard(__webpack_require__(309));
 
 var _moduleStatuses = _interopRequireDefault(__webpack_require__(86));
 
@@ -395940,7 +395940,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 var events_1 = __webpack_require__(103);
 var Constants_1 = __webpack_require__(160);
 var Enums_1 = __webpack_require__(116);
-var Exceptions_1 = __webpack_require__(301);
+var Exceptions_1 = __webpack_require__(302);
 var Utils_1 = __webpack_require__(178);
 /**
  * @class DTMF
@@ -398107,7 +398107,7 @@ __webpack_require__(10);
 
 __webpack_require__(73);
 
-var uuid = _interopRequireWildcard(__webpack_require__(308));
+var uuid = _interopRequireWildcard(__webpack_require__(309));
 
 function _getRequireWildcardCache(nodeInterop) { if (typeof WeakMap !== "function") return null; var cacheBabelInterop = new WeakMap(); var cacheNodeInterop = new WeakMap(); return (_getRequireWildcardCache = function _getRequireWildcardCache(nodeInterop) { return nodeInterop ? cacheNodeInterop : cacheBabelInterop; })(nodeInterop); }
 
@@ -399224,7 +399224,7 @@ var _di = __webpack_require__(26);
 
 var _proxify = __webpack_require__(61);
 
-var _background = _interopRequireDefault(__webpack_require__(295));
+var _background = _interopRequireDefault(__webpack_require__(296));
 
 var _interface = __webpack_require__(1482);
 
@@ -400510,7 +400510,7 @@ exports.ThemeContainer = void 0;
 
 __webpack_require__(28);
 
-__webpack_require__(270);
+__webpack_require__(271);
 
 __webpack_require__(22);
 
@@ -400627,7 +400627,7 @@ var _InputField = _interopRequireDefault(__webpack_require__(413));
 
 var _TextInput = _interopRequireDefault(__webpack_require__(235));
 
-var _DropdownSelect = _interopRequireDefault(__webpack_require__(273));
+var _DropdownSelect = _interopRequireDefault(__webpack_require__(274));
 
 var _SaveButton = _interopRequireDefault(__webpack_require__(496));
 
@@ -404349,7 +404349,7 @@ exports["default"] = void 0;
 
 __webpack_require__(19);
 
-__webpack_require__(289);
+__webpack_require__(290);
 
 __webpack_require__(33);
 
@@ -407484,7 +407484,7 @@ var _Answer = _interopRequireDefault(__webpack_require__(470));
 
 var _Hold = _interopRequireDefault(__webpack_require__(873));
 
-var _End = _interopRequireDefault(__webpack_require__(297));
+var _End = _interopRequireDefault(__webpack_require__(298));
 
 var _CircleButton = _interopRequireDefault(__webpack_require__(192));
 
@@ -408832,7 +408832,7 @@ var _BackHeader = _interopRequireDefault(__webpack_require__(147));
 
 var _audios = _interopRequireDefault(__webpack_require__(1487));
 
-var _End = _interopRequireDefault(__webpack_require__(297));
+var _End = _interopRequireDefault(__webpack_require__(298));
 
 var _styles = _interopRequireDefault(__webpack_require__(4535));
 
@@ -411553,7 +411553,7 @@ var _i18n = _interopRequireDefault(__webpack_require__(4557));
 
 var _styles = _interopRequireDefault(__webpack_require__(4559));
 
-var _Modal = _interopRequireDefault(__webpack_require__(254));
+var _Modal = _interopRequireDefault(__webpack_require__(255));
 
 var _CircleButton = _interopRequireDefault(__webpack_require__(192));
 
@@ -413723,13 +413723,13 @@ var _Panel = _interopRequireDefault(__webpack_require__(214));
 
 var _InputField = _interopRequireDefault(__webpack_require__(413));
 
-var _DropdownSelect = _interopRequireDefault(__webpack_require__(273));
+var _DropdownSelect = _interopRequireDefault(__webpack_require__(274));
 
 var _Button = __webpack_require__(137);
 
 var _SaveButton = _interopRequireDefault(__webpack_require__(496));
 
-var _IconLine = _interopRequireDefault(__webpack_require__(255));
+var _IconLine = _interopRequireDefault(__webpack_require__(256));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -415563,7 +415563,7 @@ module.exports = __webpack_require__(4598);
 /***/ (function(module, exports, __webpack_require__) {
 
 var classof = __webpack_require__(1505);
-var ITERATOR = __webpack_require__(274)('iterator');
+var ITERATOR = __webpack_require__(275)('iterator');
 var Iterators = __webpack_require__(473);
 module.exports = __webpack_require__(168).isIterable = function (it) {
   var O = Object(it);
@@ -415607,7 +415607,7 @@ module.exports = __webpack_require__(168).getIterator = function (it) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var classof = __webpack_require__(1505);
-var ITERATOR = __webpack_require__(274)('iterator');
+var ITERATOR = __webpack_require__(275)('iterator');
 var Iterators = __webpack_require__(473);
 module.exports = __webpack_require__(168).getIteratorMethod = function (it) {
   if (it != undefined) return it[ITERATOR]
@@ -417912,7 +417912,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.getPresenceStatusName = getPresenceStatusName;
 
-var _dndStatus = _interopRequireDefault(__webpack_require__(283));
+var _dndStatus = _interopRequireDefault(__webpack_require__(284));
 
 var _i18n = _interopRequireDefault(__webpack_require__(4630));
 
@@ -418684,7 +418684,7 @@ var _InputField = _interopRequireDefault(__webpack_require__(413));
 
 var _TextInput = _interopRequireDefault(__webpack_require__(235));
 
-var _DropdownSelect = _interopRequireDefault(__webpack_require__(273));
+var _DropdownSelect = _interopRequireDefault(__webpack_require__(274));
 
 var _Button = __webpack_require__(137);
 
@@ -419253,7 +419253,7 @@ var _formatNumber = _interopRequireDefault(__webpack_require__(146));
 
 var _Switch = _interopRequireDefault(__webpack_require__(215));
 
-var _DropdownSelect = _interopRequireDefault(__webpack_require__(273));
+var _DropdownSelect = _interopRequireDefault(__webpack_require__(274));
 
 var _BackHeader = _interopRequireDefault(__webpack_require__(147));
 
@@ -419261,7 +419261,7 @@ var _Button = __webpack_require__(137);
 
 var _LinkLine = _interopRequireDefault(__webpack_require__(1511));
 
-var _MeetingSection = _interopRequireDefault(__webpack_require__(303));
+var _MeetingSection = _interopRequireDefault(__webpack_require__(304));
 
 var _i18n = _interopRequireDefault(__webpack_require__(4644));
 
@@ -420877,7 +420877,7 @@ exports.ModalV2 = void 0;
 
 __webpack_require__(28);
 
-__webpack_require__(270);
+__webpack_require__(271);
 
 __webpack_require__(22);
 
@@ -421455,7 +421455,7 @@ __webpack_require__(19);
 
 __webpack_require__(22);
 
-__webpack_require__(289);
+__webpack_require__(290);
 
 __webpack_require__(40);
 
@@ -423198,7 +423198,7 @@ var _react = _interopRequireWildcard(__webpack_require__(0));
 
 var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
-var _Modal = _interopRequireDefault(__webpack_require__(254));
+var _Modal = _interopRequireDefault(__webpack_require__(255));
 
 var _styles = _interopRequireDefault(__webpack_require__(4675));
 
@@ -427253,7 +427253,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-var uniqueId_1 = __importDefault(__webpack_require__(262));
+var uniqueId_1 = __importDefault(__webpack_require__(263));
 var useResultRef_1 = __webpack_require__(603);
 var DEFAULT_PREFIX = 'rc-juno-id-';
 /**
@@ -431772,7 +431772,7 @@ var _react = _interopRequireWildcard(__webpack_require__(0));
 
 var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
-var _Modal = _interopRequireDefault(__webpack_require__(254));
+var _Modal = _interopRequireDefault(__webpack_require__(255));
 
 var _SearchInput = __webpack_require__(484);
 
@@ -433061,7 +433061,7 @@ exports["default"] = _default;
 
 function _toConsumableArray(arr) { if (Array.isArray(arr)) { for (var i = 0, arr2 = Array(arr.length); i < arr.length; i++) { arr2[i] = arr[i]; } return arr2; } else { return Array.from(arr); } }
 
-var xtend = __webpack_require__(277);
+var xtend = __webpack_require__(278);
 var unified = __webpack_require__(4844);
 var parse = __webpack_require__(4857);
 var PropTypes = __webpack_require__(2);
@@ -434419,7 +434419,7 @@ module.exports = function (x) {
 
 
 var unherit = __webpack_require__(4858);
-var xtend = __webpack_require__(277);
+var xtend = __webpack_require__(278);
 var Parser = __webpack_require__(4859);
 
 module.exports = parse;
@@ -434439,7 +434439,7 @@ function parse(options) {
 "use strict";
 
 
-var xtend = __webpack_require__(277)
+var xtend = __webpack_require__(278)
 var inherits = __webpack_require__(89)
 
 module.exports = unherit
@@ -434491,7 +434491,7 @@ function unherit(Super) {
 "use strict";
 
 
-var xtend = __webpack_require__(277);
+var xtend = __webpack_require__(278);
 var toggle = __webpack_require__(4860);
 var vfileLocation = __webpack_require__(4861);
 var unescape = __webpack_require__(4862);
@@ -434805,7 +434805,7 @@ function factory(ctx, key) {
 "use strict";
 
 
-var xtend = __webpack_require__(277);
+var xtend = __webpack_require__(278);
 var entities = __webpack_require__(965);
 
 module.exports = factory;
@@ -435302,7 +435302,7 @@ function factory(type) {
 "use strict";
 
 
-var xtend = __webpack_require__(277);
+var xtend = __webpack_require__(278);
 var escapes = __webpack_require__(4871);
 var defaults = __webpack_require__(1543);
 
@@ -435426,7 +435426,7 @@ module.exports = JSON.parse("[\"address\",\"article\",\"aside\",\"base\",\"basef
 "use strict";
 
 
-var xtend = __webpack_require__(277);
+var xtend = __webpack_require__(278);
 var removePosition = __webpack_require__(4874);
 
 module.exports = parse;
@@ -440039,7 +440039,7 @@ function untangle(node, index, parent, mode) {
 
 
 var React = __webpack_require__(0);
-var xtend = __webpack_require__(277);
+var xtend = __webpack_require__(278);
 
 function astToReact(node, options) {
   var parent = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
@@ -440325,7 +440325,7 @@ module.exports = function uriTransformer(uri) {
 /* eslint-disable react/prop-types, react/no-multi-comp */
 
 
-var xtend = __webpack_require__(277);
+var xtend = __webpack_require__(278);
 var React = __webpack_require__(0);
 var createElement = React.createElement;
 
@@ -444065,13 +444065,13 @@ var BlockMapBuilder = __webpack_require__(486);
 var CharacterMetadata = __webpack_require__(194);
 var ContentBlock = __webpack_require__(353);
 var ContentBlockNode = __webpack_require__(212);
-var DraftFeatureFlags = __webpack_require__(304);
+var DraftFeatureFlags = __webpack_require__(305);
 var DraftModifier = __webpack_require__(179);
 var EditorState = __webpack_require__(108);
 var Immutable = __webpack_require__(68);
 var SelectionState = __webpack_require__(408);
 
-var generateRandomKey = __webpack_require__(278);
+var generateRandomKey = __webpack_require__(279);
 var moveBlockInContentState = __webpack_require__(4948);
 
 var experimentalTreeDataSupport = DraftFeatureFlags.draft_tree_data_support;
@@ -445329,7 +445329,7 @@ module.exports = removeRangeFromContentState;
 var ContentBlockNode = __webpack_require__(212);
 var Immutable = __webpack_require__(68);
 
-var generateRandomKey = __webpack_require__(278);
+var generateRandomKey = __webpack_require__(279);
 var invariant = __webpack_require__(102);
 
 var List = Immutable.List,
@@ -445967,7 +445967,7 @@ var UserAgent = __webpack_require__(251);
 
 var cx = __webpack_require__(409);
 var emptyFunction = __webpack_require__(971);
-var generateRandomKey = __webpack_require__(278);
+var generateRandomKey = __webpack_require__(279);
 var getDefaultKeyBinding = __webpack_require__(1574);
 var getScrollPosition = __webpack_require__(980);
 var invariant = __webpack_require__(102);
@@ -446418,7 +446418,7 @@ module.exports = DraftEditor;
 
 
 
-var DraftFeatureFlags = __webpack_require__(304);
+var DraftFeatureFlags = __webpack_require__(305);
 var DraftModifier = __webpack_require__(179);
 var EditorState = __webpack_require__(108);
 var Keys = __webpack_require__(976);
@@ -450228,7 +450228,7 @@ module.exports = editOnFocus;
 
 
 
-var DraftFeatureFlags = __webpack_require__(304);
+var DraftFeatureFlags = __webpack_require__(305);
 var DraftModifier = __webpack_require__(179);
 var DraftOffsetKey = __webpack_require__(415);
 var EditorState = __webpack_require__(108);
@@ -451578,11 +451578,11 @@ var _extends = _assign || function (target) { for (var i = 1; i < arguments.leng
 var CharacterMetadata = __webpack_require__(194);
 var ContentBlock = __webpack_require__(353);
 var ContentBlockNode = __webpack_require__(212);
-var DraftFeatureFlags = __webpack_require__(304);
+var DraftFeatureFlags = __webpack_require__(305);
 var Immutable = __webpack_require__(68);
 
 var convertFromHTMLtoContentBlocks = __webpack_require__(1571);
-var generateRandomKey = __webpack_require__(278);
+var generateRandomKey = __webpack_require__(279);
 var getSafeBodyFromHTML = __webpack_require__(1572);
 var sanitizeDraftText = __webpack_require__(973);
 
@@ -452207,7 +452207,7 @@ var ContentBlock = __webpack_require__(353);
 var ContentBlockNode = __webpack_require__(212);
 var ContentState = __webpack_require__(972);
 var DraftEntity = __webpack_require__(607);
-var DraftFeatureFlags = __webpack_require__(304);
+var DraftFeatureFlags = __webpack_require__(305);
 var DraftTreeAdapter = __webpack_require__(5014);
 var Immutable = __webpack_require__(68);
 var SelectionState = __webpack_require__(408);
@@ -452215,7 +452215,7 @@ var SelectionState = __webpack_require__(408);
 var createCharacterList = __webpack_require__(5015);
 var decodeEntityRanges = __webpack_require__(5016);
 var decodeInlineStyleRanges = __webpack_require__(5017);
-var generateRandomKey = __webpack_require__(278);
+var generateRandomKey = __webpack_require__(279);
 var invariant = __webpack_require__(102);
 
 var experimentalTreeDataSupport = DraftFeatureFlags.draft_tree_data_support;
@@ -454788,7 +454788,7 @@ var _i18n = _interopRequireDefault(__webpack_require__(984));
 
 var _styles = _interopRequireDefault(__webpack_require__(985));
 
-var _Modal = _interopRequireDefault(__webpack_require__(254));
+var _Modal = _interopRequireDefault(__webpack_require__(255));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -455107,7 +455107,7 @@ var _MediaObject = _interopRequireDefault(__webpack_require__(1354));
 
 var _CircleButton = _interopRequireDefault(__webpack_require__(192));
 
-var _End = _interopRequireDefault(__webpack_require__(297));
+var _End = _interopRequireDefault(__webpack_require__(298));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -455803,7 +455803,7 @@ var _CircleButton = _interopRequireDefault(__webpack_require__(192));
 
 var _Flip = _interopRequireDefault(__webpack_require__(1500));
 
-var _End = _interopRequireDefault(__webpack_require__(297));
+var _End = _interopRequireDefault(__webpack_require__(298));
 
 var _styles = _interopRequireDefault(__webpack_require__(5054));
 
@@ -459987,7 +459987,7 @@ var _reactWidgetsMoment = _interopRequireDefault(__webpack_require__(5086));
 
 var _Meeting = __webpack_require__(325);
 
-var _i18n = _interopRequireDefault(__webpack_require__(305));
+var _i18n = _interopRequireDefault(__webpack_require__(306));
 
 var _MeetingDate = __webpack_require__(5089);
 
@@ -460001,7 +460001,7 @@ var _MeetingTopic = __webpack_require__(5134);
 
 var _RecurringOptions = __webpack_require__(5135);
 
-var _styles = _interopRequireDefault(__webpack_require__(307));
+var _styles = _interopRequireDefault(__webpack_require__(308));
 
 var _VideoAudioOptions = __webpack_require__(5136);
 
@@ -460652,13 +460652,13 @@ var _Date = _interopRequireDefault(__webpack_require__(5124));
 
 var _Time = _interopRequireDefault(__webpack_require__(5125));
 
-var _MeetingSection = _interopRequireDefault(__webpack_require__(303));
+var _MeetingSection = _interopRequireDefault(__webpack_require__(304));
 
 var _constants = __webpack_require__(616);
 
-var _i18n = _interopRequireDefault(__webpack_require__(305));
+var _i18n = _interopRequireDefault(__webpack_require__(306));
 
-var _styles = _interopRequireDefault(__webpack_require__(307));
+var _styles = _interopRequireDefault(__webpack_require__(308));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -461018,7 +461018,7 @@ var _scrollManager = _interopRequireDefault(__webpack_require__(1598));
 
 var _interaction = __webpack_require__(615);
 
-var _dates = _interopRequireDefault(__webpack_require__(306));
+var _dates = _interopRequireDefault(__webpack_require__(307));
 
 var _localizers = __webpack_require__(213);
 
@@ -462023,7 +462023,7 @@ var _interopRequireDefault = __webpack_require__(92);
 exports.__esModule = true;
 exports.default = void 0;
 
-var _inDOM = _interopRequireDefault(__webpack_require__(302));
+var _inDOM = _interopRequireDefault(__webpack_require__(303));
 
 var _on = _interopRequireDefault(__webpack_require__(1585));
 
@@ -462280,7 +462280,7 @@ var CustomPropTypes = _interopRequireWildcard(__webpack_require__(180));
 
 var Props = _interopRequireWildcard(__webpack_require__(232));
 
-var _dates = _interopRequireDefault(__webpack_require__(306));
+var _dates = _interopRequireDefault(__webpack_require__(307));
 
 var _widgetHelpers = __webpack_require__(490);
 
@@ -463240,7 +463240,7 @@ var _react = _interopRequireDefault(__webpack_require__(0));
 
 var _CalendarView = _interopRequireDefault(__webpack_require__(613));
 
-var _dates = _interopRequireDefault(__webpack_require__(306));
+var _dates = _interopRequireDefault(__webpack_require__(307));
 
 var _localizers = __webpack_require__(213);
 
@@ -463624,7 +463624,7 @@ var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
 var _CalendarView = _interopRequireDefault(__webpack_require__(613));
 
-var _dates = _interopRequireDefault(__webpack_require__(306));
+var _dates = _interopRequireDefault(__webpack_require__(307));
 
 var _localizers = __webpack_require__(213);
 
@@ -463745,7 +463745,7 @@ var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
 var _CalendarView = _interopRequireDefault(__webpack_require__(613));
 
-var _dates = _interopRequireDefault(__webpack_require__(306));
+var _dates = _interopRequireDefault(__webpack_require__(307));
 
 var _localizers = __webpack_require__(213);
 
@@ -463870,7 +463870,7 @@ var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
 var _CalendarView = _interopRequireDefault(__webpack_require__(613));
 
-var _dates = _interopRequireDefault(__webpack_require__(306));
+var _dates = _interopRequireDefault(__webpack_require__(307));
 
 var _localizers = __webpack_require__(213);
 
@@ -464187,7 +464187,7 @@ var _interopRequireDefault = __webpack_require__(92);
 exports.__esModule = true;
 exports.default = matches;
 
-var _inDOM = _interopRequireDefault(__webpack_require__(302));
+var _inDOM = _interopRequireDefault(__webpack_require__(303));
 
 var _querySelectorAll = _interopRequireDefault(__webpack_require__(1588));
 
@@ -464452,7 +464452,7 @@ var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
 var _List = _interopRequireDefault(__webpack_require__(1594));
 
-var _dates = _interopRequireDefault(__webpack_require__(306));
+var _dates = _interopRequireDefault(__webpack_require__(307));
 
 var _reduceToListState = _interopRequireDefault(__webpack_require__(992));
 
@@ -464862,7 +464862,7 @@ var _interopRequireDefault = __webpack_require__(92);
 exports.__esModule = true;
 exports.default = void 0;
 
-var _inDOM = _interopRequireDefault(__webpack_require__(302));
+var _inDOM = _interopRequireDefault(__webpack_require__(303));
 
 var vendors = ['', 'webkit', 'moz', 'o', 'ms'];
 var cancel = 'clearTimeout';
@@ -465014,15 +465014,15 @@ var _react = _interopRequireDefault(__webpack_require__(0));
 
 var _DropdownList = _interopRequireDefault(__webpack_require__(5127));
 
-var _MeetingSection = _interopRequireDefault(__webpack_require__(303));
+var _MeetingSection = _interopRequireDefault(__webpack_require__(304));
 
 var _constants = __webpack_require__(616);
 
 var _helpers = __webpack_require__(5131);
 
-var _i18n = _interopRequireDefault(__webpack_require__(305));
+var _i18n = _interopRequireDefault(__webpack_require__(306));
 
-var _styles = _interopRequireDefault(__webpack_require__(307));
+var _styles = _interopRequireDefault(__webpack_require__(308));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -466112,11 +466112,11 @@ var _react = _interopRequireDefault(__webpack_require__(0));
 
 var _CheckBox = _interopRequireDefault(__webpack_require__(952));
 
-var _MeetingSection = _interopRequireDefault(__webpack_require__(303));
+var _MeetingSection = _interopRequireDefault(__webpack_require__(304));
 
-var _i18n = _interopRequireDefault(__webpack_require__(305));
+var _i18n = _interopRequireDefault(__webpack_require__(306));
 
-var _styles = _interopRequireDefault(__webpack_require__(307));
+var _styles = _interopRequireDefault(__webpack_require__(308));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -466204,15 +466204,15 @@ var _classnames = _interopRequireDefault(__webpack_require__(25));
 
 var _react = _interopRequireDefault(__webpack_require__(0));
 
-var _MeetingSection = _interopRequireDefault(__webpack_require__(303));
+var _MeetingSection = _interopRequireDefault(__webpack_require__(304));
 
 var _Switch = _interopRequireDefault(__webpack_require__(215));
 
 var _constants = __webpack_require__(616);
 
-var _i18n = _interopRequireDefault(__webpack_require__(305));
+var _i18n = _interopRequireDefault(__webpack_require__(306));
 
-var _styles = _interopRequireDefault(__webpack_require__(307));
+var _styles = _interopRequireDefault(__webpack_require__(308));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -466344,13 +466344,13 @@ __webpack_require__(355);
 
 var _react = _interopRequireDefault(__webpack_require__(0));
 
-var _MeetingSection = _interopRequireDefault(__webpack_require__(303));
+var _MeetingSection = _interopRequireDefault(__webpack_require__(304));
 
 var _constants = __webpack_require__(616);
 
-var _i18n = _interopRequireDefault(__webpack_require__(305));
+var _i18n = _interopRequireDefault(__webpack_require__(306));
 
-var _styles = _interopRequireDefault(__webpack_require__(307));
+var _styles = _interopRequireDefault(__webpack_require__(308));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -466466,13 +466466,13 @@ var _Meeting = __webpack_require__(325);
 
 var _react = _interopRequireDefault(__webpack_require__(0));
 
-var _MeetingSection = _interopRequireDefault(__webpack_require__(303));
+var _MeetingSection = _interopRequireDefault(__webpack_require__(304));
 
 var _Switch = _interopRequireDefault(__webpack_require__(215));
 
-var _i18n = _interopRequireDefault(__webpack_require__(305));
+var _i18n = _interopRequireDefault(__webpack_require__(306));
 
-var _styles = _interopRequireDefault(__webpack_require__(307));
+var _styles = _interopRequireDefault(__webpack_require__(308));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -466560,15 +466560,15 @@ var _react = _interopRequireDefault(__webpack_require__(0));
 
 var _CheckBox = _interopRequireDefault(__webpack_require__(952));
 
-var _DropdownSelect = _interopRequireDefault(__webpack_require__(273));
+var _DropdownSelect = _interopRequireDefault(__webpack_require__(274));
 
-var _MeetingSection = _interopRequireDefault(__webpack_require__(303));
+var _MeetingSection = _interopRequireDefault(__webpack_require__(304));
 
 var _Switch = _interopRequireDefault(__webpack_require__(215));
 
-var _i18n = _interopRequireDefault(__webpack_require__(305));
+var _i18n = _interopRequireDefault(__webpack_require__(306));
 
-var _styles = _interopRequireDefault(__webpack_require__(307));
+var _styles = _interopRequireDefault(__webpack_require__(308));
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
 
@@ -466778,7 +466778,7 @@ exports.VideoConfig = void 0;
 
 __webpack_require__(28);
 
-__webpack_require__(270);
+__webpack_require__(271);
 
 __webpack_require__(18);
 
@@ -468531,7 +468531,7 @@ __webpack_require__(11);
 
 __webpack_require__(28);
 
-__webpack_require__(270);
+__webpack_require__(271);
 
 Object.defineProperty(exports, "__esModule", {
   value: true
@@ -474186,7 +474186,7 @@ exports.ClickToDial = void 0;
 
 var _react = _interopRequireDefault(__webpack_require__(0));
 
-var _IconLine = _interopRequireDefault(__webpack_require__(255));
+var _IconLine = _interopRequireDefault(__webpack_require__(256));
 
 var _Switch = _interopRequireDefault(__webpack_require__(215));
 
@@ -474636,7 +474636,7 @@ var _react = _interopRequireWildcard(__webpack_require__(0));
 
 var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
-var _DropdownSelect = _interopRequireDefault(__webpack_require__(273));
+var _DropdownSelect = _interopRequireDefault(__webpack_require__(274));
 
 var _i18n = _interopRequireDefault(__webpack_require__(5241));
 
@@ -475123,9 +475123,9 @@ var _classnames = _interopRequireDefault(__webpack_require__(25));
 
 var _presenceStatus = __webpack_require__(433);
 
-var _dndStatus = _interopRequireDefault(__webpack_require__(283));
+var _dndStatus = _interopRequireDefault(__webpack_require__(284));
 
-var _IconLine = _interopRequireDefault(__webpack_require__(255));
+var _IconLine = _interopRequireDefault(__webpack_require__(256));
 
 var _Line = _interopRequireDefault(__webpack_require__(199));
 
@@ -475307,7 +475307,7 @@ var _propTypes = _interopRequireDefault(__webpack_require__(2));
 
 var _classnames = _interopRequireDefault(__webpack_require__(25));
 
-var _dndStatus = _interopRequireDefault(__webpack_require__(283));
+var _dndStatus = _interopRequireDefault(__webpack_require__(284));
 
 var _PresenceStatusIcon = _interopRequireDefault(__webpack_require__(599));
 
@@ -475657,7 +475657,7 @@ var _classnames = _interopRequireDefault(__webpack_require__(25));
 
 var _react = _interopRequireDefault(__webpack_require__(0));
 
-var _IconLine = _interopRequireDefault(__webpack_require__(255));
+var _IconLine = _interopRequireDefault(__webpack_require__(256));
 
 var _Switch = _interopRequireDefault(__webpack_require__(215));
 
@@ -475863,7 +475863,7 @@ var _DynamicsFont = _interopRequireDefault(__webpack_require__(119));
 
 var _Eula = _interopRequireDefault(__webpack_require__(995));
 
-var _IconLine = _interopRequireDefault(__webpack_require__(255));
+var _IconLine = _interopRequireDefault(__webpack_require__(256));
 
 var _Line = _interopRequireDefault(__webpack_require__(199));
 
@@ -478278,7 +478278,7 @@ var es6_regexp_split = __webpack_require__(91);
 var fetch = __webpack_require__(3697);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/sdk/lib/SDK.js
-var SDK = __webpack_require__(260);
+var SDK = __webpack_require__(261);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/lib/RingCentralClient/index.js
 var RingCentralClient = __webpack_require__(1049);
@@ -478368,7 +478368,7 @@ var DialingPlan = __webpack_require__(1713);
 var DialingPlan_default = /*#__PURE__*/__webpack_require__.n(DialingPlan);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/modules/DataFetcherV2/index.js
-var DataFetcherV2 = __webpack_require__(279);
+var DataFetcherV2 = __webpack_require__(280);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/modules/ExtensionDevice/index.js
 var ExtensionDevice = __webpack_require__(1714);
@@ -483063,7 +483063,7 @@ var ObjectMap = __webpack_require__(27);
 var presenceStatus_enum = __webpack_require__(433);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/modules/Presence/dndStatus.js
-var Presence_dndStatus = __webpack_require__(283);
+var Presence_dndStatus = __webpack_require__(284);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/modules/CallingSettings/callingOptions.js
 var callingOptions = __webpack_require__(326);
@@ -483076,6 +483076,9 @@ var sessionStatus_default = /*#__PURE__*/__webpack_require__.n(sessionStatus);
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/modules/Webphone/recordStatus.js
 var recordStatus = __webpack_require__(156);
 var recordStatus_default = /*#__PURE__*/__webpack_require__.n(recordStatus);
+
+// EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/modules/Webphone/webphoneHelper.js
+var webphoneHelper = __webpack_require__(254);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/lib/ensureExist.js
 var ensureExist = __webpack_require__(88);
@@ -483403,6 +483406,7 @@ var Adapter_dec, Adapter_class, Adapter_temp;
 
 
 
+
 function findExistedConversation(conversations, phoneNumber) {
   return conversations.find(function (conversation) {
     if (!conversation.to || conversation.to.length > 1) {
@@ -483602,7 +483606,11 @@ var Adapter_Adapter = (Adapter_dec = Object(di["Module"])({
     _this._webphone.onCallRing(function (session) {
       _this.ringCallNotify(session);
 
-      setOutputDeviceWhenCall(_this._webphone, _this._audioSettings);
+      setOutputDeviceWhenCall(_this._webphone, _this._audioSettings); // TODO: this will be support in new widgets lib
+
+      if (_this._webphone._webphone && _this._webphone.activeSession && !Object(webphoneHelper["isOnHold"])(_this._webphone.activeSession)) {
+        _this._webphone._webphone.userAgent.audioHelper.playIncoming(false);
+      }
     });
 
     _this._webphone.onCallHold(function (session) {
@@ -484018,16 +484026,19 @@ var Adapter_Adapter = (Adapter_dec = Object(di["Module"])({
 
       this._loggedIn = this._auth.loggedIn;
       var loginNumber;
+      var contractedCountryCode;
 
       if (this._loggedIn) {
         var extensionNumber = this._extensionInfo.extensionNumber && this._extensionInfo.extensionNumber !== '0' ? this._extensionInfo.extensionNumber : null;
         loginNumber = [this._accountInfo.mainCompanyNumber, extensionNumber].join('*');
+        contractedCountryCode = this._accountInfo.serviceInfo && this._accountInfo.serviceInfo.contractedCountry && this._accountInfo.serviceInfo.contractedCountry.isoCode;
       }
 
       this._postMessage({
         type: 'rc-login-status-notify',
         loggedIn: this._loggedIn,
-        loginNumber: loginNumber
+        loginNumber: loginNumber,
+        contractedCountryCode: contractedCountryCode
       });
     }
   }, {
@@ -488742,7 +488753,7 @@ var GlipPersons_NewGlipPersons = (GlipPersons_dec = Object(di["Module"])({
 }(GlipPersons_default.a)) || GlipPersons_class);
 
 // EXTERNAL MODULE: ./node_modules/raven-js/src/singleton.js
-var singleton = __webpack_require__(282);
+var singleton = __webpack_require__(283);
 var singleton_default = /*#__PURE__*/__webpack_require__.n(singleton);
 
 // CONCATENATED MODULE: ./src/modules/ErrorLogger/index.js
@@ -489632,9 +489643,6 @@ var MultipleTabsTransport_MultipleTabsTransport = /*#__PURE__*/function (_Transp
 
   return MultipleTabsTransport;
 }(TransportBase_default.a);
-// EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/modules/Webphone/webphoneHelper.js
-var webphoneHelper = __webpack_require__(309);
-
 // CONCATENATED MODULE: ./src/modules/Webphone/helper.js
 
 
@@ -491302,7 +491310,7 @@ var MeetingHomeUI_MeetingHomeUI = (MeetingHomeUI_dec = Object(di["Module"])({
 }(RcUIModule_default.a), MeetingHomeUI_temp)) || MeetingHomeUI_class);
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es6.date.to-iso-string.js
-var es6_date_to_iso_string = __webpack_require__(288);
+var es6_date_to_iso_string = __webpack_require__(289);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/commons/modules/RcVideo/RcVideo.js
 var RcVideo = __webpack_require__(1820);
@@ -494941,7 +494949,7 @@ var Line = __webpack_require__(199);
 var Line_default = /*#__PURE__*/__webpack_require__.n(Line);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/widgets/components/IconLine/index.js
-var IconLine = __webpack_require__(255);
+var IconLine = __webpack_require__(256);
 var IconLine_default = /*#__PURE__*/__webpack_require__.n(IconLine);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/widgets/components/TextInput/index.js
@@ -495225,7 +495233,7 @@ var Spinner = __webpack_require__(414);
 var Spinner_default = /*#__PURE__*/__webpack_require__.n(Spinner);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/widgets/components/RecentActivityMessages/styles.scss
-var RecentActivityMessages_styles = __webpack_require__(264);
+var RecentActivityMessages_styles = __webpack_require__(265);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/widgets/components/RecentActivityMessages/i18n/index.js
 var RecentActivityMessages_i18n = __webpack_require__(1043);
@@ -496800,7 +496808,7 @@ var CopyToClipboard = __webpack_require__(1876);
 var CopyToClipboard_default = /*#__PURE__*/__webpack_require__.n(CopyToClipboard);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/widgets/components/Modal/index.js
-var Modal = __webpack_require__(254);
+var Modal = __webpack_require__(255);
 var Modal_default = /*#__PURE__*/__webpack_require__.n(Modal);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral-integration/widgets/components/AlertRenderer/MeetingAlert/i18n/index.js
@@ -499592,7 +499600,7 @@ CSSTransition_CSSTransition.defaultProps = {
 CSSTransition_CSSTransition.propTypes =  false ? undefined : {};
 /* harmony default export */ var esm_CSSTransition = (CSSTransition_CSSTransition);
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/assertThisInitialized.js
-var assertThisInitialized = __webpack_require__(261);
+var assertThisInitialized = __webpack_require__(262);
 
 // CONCATENATED MODULE: ./node_modules/@material-ui/pickers/node_modules/react-transition-group/esm/utils/ChildMapping.js
 
@@ -502217,7 +502225,7 @@ function cloneProps(iconProp, size) {
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(51);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(237);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(112);
-/* harmony import */ var _Buttons_IconButton_utils__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(265);
+/* harmony import */ var _Buttons_IconButton_utils__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(266);
 var __makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
     if (Object.defineProperty) { Object.defineProperty(cooked, "raw", { value: raw }); } else { cooked.raw = raw; }
     return cooked;
@@ -503673,7 +503681,7 @@ function mergeClasses() {
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return iconButtonStyle; });
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(51);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(323);
-/* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(263);
+/* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(264);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(202);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(79);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(679);
@@ -503682,7 +503690,7 @@ function mergeClasses() {
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(1014);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(237);
 /* harmony import */ var _Icon__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(514);
-/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(265);
+/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(266);
 var __makeTemplateObject = (undefined && undefined.__makeTemplateObject) || function (cooked, raw) {
     if (Object.defineProperty) { Object.defineProperty(cooked, "raw", { value: raw }); } else { cooked.raw = raw; }
     return cooked;
@@ -504240,7 +504248,7 @@ var Button = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2__["forwardRef"](funct
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(157);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(51);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(508);
-/* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(263);
+/* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(264);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(202);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(237);
 /* harmony import */ var _foundation__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(323);
@@ -504612,7 +504620,7 @@ module.exports = JSON.parse("{\"0\":\"data:audio/ogg;base64,T2dnUwACAAAAAAAAAACD
 /* harmony import */ var _InputBase_utils__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(366);
 /* harmony import */ var _styles_withStyles__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(31);
 /* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(46);
-/* harmony import */ var _utils_isMuiElement__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(259);
+/* harmony import */ var _utils_isMuiElement__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(260);
 /* harmony import */ var _FormControlContext__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(365);
 
 
@@ -505296,7 +505304,7 @@ var templateObject_1, templateObject_2, templateObject_3;
 /* harmony import */ var clsx__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(12);
 /* harmony import */ var _styles_withStyles__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(31);
 /* harmony import */ var _ButtonBase__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(372);
-/* harmony import */ var _utils_isMuiElement__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(259);
+/* harmony import */ var _utils_isMuiElement__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(260);
 /* harmony import */ var _utils_useForkRef__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(69);
 /* harmony import */ var _List_ListContext__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(219);
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(50);
@@ -505811,7 +505819,7 @@ var typography = __webpack_require__(508);
 var px = __webpack_require__(202);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Buttons/IconButton/utils/IconButtonUtils.js
-var IconButtonUtils = __webpack_require__(265);
+var IconButtonUtils = __webpack_require__(266);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/components/Forms/TextField/utils/TextFieldUtils.js
 var TextFieldUtils = __webpack_require__(5496);
@@ -505820,7 +505828,7 @@ var TextFieldUtils = __webpack_require__(5496);
 var ClearIconButton = __webpack_require__(511);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/radius.js
-var styles_radius = __webpack_require__(263);
+var styles_radius = __webpack_require__(264);
 
 // EXTERNAL MODULE: ./node_modules/@ringcentral/juno/es6/foundation/styles/fakeBorder.js
 var fakeBorder = __webpack_require__(682);
