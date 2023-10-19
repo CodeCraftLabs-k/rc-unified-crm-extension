@@ -44,12 +44,6 @@ export default () => {
                 ['rc-crm-extension-version']: config.version
             });
         }
-        if(e.data.type === 'rc-show-first-time-welcome')
-        {
-            setIsOpen(true);
-            setTitle('Hello');
-            setMessage(config.welcomeMessage[platformName]);
-        }
     }
     useEffect(() => {
         async function getPlatformName() {
